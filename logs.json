@@ -1,0 +1,4831 @@
+facs/stream01:11:28
+
+{
+  "batch_timestamp": 1763964688.6228926,
+  "interval_seconds": 15,
+  "frames_analyzed": 10,
+  "frames_buffered": 10,
+  "results": [
+    {
+      "face_id": "face_0",
+      "bounding_box": {
+        "x": 326.993408203125,
+        "y": 4.535305023193359,
+        "width": 133.48190307617188,
+        "height": 177.0082893371582
+      },
+      "emotions": {
+        "top_3": [
+          {
+            "name": "Concentration",
+            "score": 0.494
+          },
+          {
+            "name": "Calmness",
+            "score": 0.4775
+          },
+          {
+            "name": "Boredom",
+            "score": 0.4462
+          }
+        ],
+        "all_emotions": [
+          {
+            "name": "Concentration",
+            "score": 0.494
+          },
+          {
+            "name": "Calmness",
+            "score": 0.4775
+          },
+          {
+            "name": "Boredom",
+            "score": 0.4462
+          },
+          {
+            "name": "Confusion",
+            "score": 0.4219
+          },
+          {
+            "name": "Doubt",
+            "score": 0.3542
+          },
+          {
+            "name": "Disappointment",
+            "score": 0.3267
+          },
+          {
+            "name": "Interest",
+            "score": 0.3026
+          },
+          {
+            "name": "Tiredness",
+            "score": 0.277
+          },
+          {
+            "name": "Sadness",
+            "score": 0.2518
+          },
+          {
+            "name": "Contemplation",
+            "score": 0.2381
+          },
+          {
+            "name": "Distress",
+            "score": 0.2084
+          },
+          {
+            "name": "Awkwardness",
+            "score": 0.204
+          },
+          {
+            "name": "Contempt",
+            "score": 0.1873
+          },
+          {
+            "name": "Anxiety",
+            "score": 0.1677
+          },
+          {
+            "name": "Realization",
+            "score": 0.1676
+          },
+          {
+            "name": "Determination",
+            "score": 0.1398
+          },
+          {
+            "name": "Entrancement",
+            "score": 0.1342
+          },
+          {
+            "name": "Contentment",
+            "score": 0.128
+          },
+          {
+            "name": "Pain",
+            "score": 0.1247
+          },
+          {
+            "name": "Amusement",
+            "score": 0.1217
+          },
+          {
+            "name": "Satisfaction",
+            "score": 0.1104
+          },
+          {
+            "name": "Fear",
+            "score": 0.109
+          },
+          {
+            "name": "Embarrassment",
+            "score": 0.1024
+          },
+          {
+            "name": "Awe",
+            "score": 0.1004
+          },
+          {
+            "name": "Disgust",
+            "score": 0.0992
+          },
+          {
+            "name": "Anger",
+            "score": 0.0985
+          },
+          {
+            "name": "Admiration",
+            "score": 0.0968
+          },
+          {
+            "name": "Empathic Pain",
+            "score": 0.0947
+          },
+          {
+            "name": "Guilt",
+            "score": 0.0922
+          },
+          {
+            "name": "Love",
+            "score": 0.0851
+          },
+          {
+            "name": "Joy",
+            "score": 0.0822
+          },
+          {
+            "name": "Shame",
+            "score": 0.0793
+          },
+          {
+            "name": "Relief",
+            "score": 0.075
+          },
+          {
+            "name": "Nostalgia",
+            "score": 0.071
+          },
+          {
+            "name": "Adoration",
+            "score": 0.0702
+          },
+          {
+            "name": "Sympathy",
+            "score": 0.07
+          },
+          {
+            "name": "Surprise (negative)",
+            "score": 0.0691
+          },
+          {
+            "name": "Aesthetic Appreciation",
+            "score": 0.069
+          },
+          {
+            "name": "Pride",
+            "score": 0.067
+          },
+          {
+            "name": "Excitement",
+            "score": 0.0613
+          },
+          {
+            "name": "Surprise (positive)",
+            "score": 0.0555
+          },
+          {
+            "name": "Craving",
+            "score": 0.0543
+          },
+          {
+            "name": "Desire",
+            "score": 0.054
+          },
+          {
+            "name": "Envy",
+            "score": 0.052
+          },
+          {
+            "name": "Horror",
+            "score": 0.0502
+          },
+          {
+            "name": "Romance",
+            "score": 0.0423
+          },
+          {
+            "name": "Ecstasy",
+            "score": 0.0313
+          },
+          {
+            "name": "Triumph",
+            "score": 0.0301
+          }
+        ],
+        "count": 48
+      },
+      "facs": [
+        {
+          "action_unit": "AU1 Inner Brow Raise",
+          "evidence": 0.3807
+        },
+        {
+          "action_unit": "AU2 Outer Brow Raise",
+          "evidence": 0.2463
+        },
+        {
+          "action_unit": "AU4 Brow Lowerer",
+          "evidence": 0.4613
+        },
+        {
+          "action_unit": "AU5 Upper Lid Raise",
+          "evidence": 0.2632
+        },
+        {
+          "action_unit": "AU6 Cheek Raise",
+          "evidence": 0.1158
+        },
+        {
+          "action_unit": "AU7 Lids Tight",
+          "evidence": 0.2523
+        },
+        {
+          "action_unit": "AU9 Nose Wrinkle",
+          "evidence": 0.039
+        },
+        {
+          "action_unit": "AU10 Upper Lip Raiser",
+          "evidence": 0.0743
+        },
+        {
+          "action_unit": "AU11 Nasolabial Furrow Deepener",
+          "evidence": 0.0334
+        },
+        {
+          "action_unit": "AU12 Lip Corner Puller",
+          "evidence": 0.1605
+        },
+        {
+          "action_unit": "AU14 Dimpler",
+          "evidence": 0.0508
+        },
+        {
+          "action_unit": "AU15 Lip Corner Depressor",
+          "evidence": 0.0824
+        },
+        {
+          "action_unit": "AU16 Lower Lip Depress",
+          "evidence": 0.0316
+        },
+        {
+          "action_unit": "AU17 Chin Raiser",
+          "evidence": 0.1996
+        },
+        {
+          "action_unit": "AU18 Lip Pucker",
+          "evidence": 0.0306
+        },
+        {
+          "action_unit": "AU19 Tongue Show",
+          "evidence": 0.017
+        },
+        {
+          "action_unit": "AU20 Lip Stretch",
+          "evidence": 0.0301
+        },
+        {
+          "action_unit": "AU22 Lip Funneler",
+          "evidence": 0.0239
+        },
+        {
+          "action_unit": "AU23 Lip Tightener",
+          "evidence": 0.1248
+        },
+        {
+          "action_unit": "AU24 Lip Presser",
+          "evidence": 0.1186
+        },
+        {
+          "action_unit": "AU25 Lips Part",
+          "evidence": 0.4075
+        },
+        {
+          "action_unit": "AU26 Jaw Drop",
+          "evidence": 0.3199
+        },
+        {
+          "action_unit": "AU27 Mouth Stretch",
+          "evidence": 0.0404
+        },
+        {
+          "action_unit": "AU28 Lips Suck",
+          "evidence": 0.0161
+        },
+        {
+          "action_unit": "AU32 Bite",
+          "evidence": 0.027
+        },
+        {
+          "action_unit": "AU34 Puff",
+          "evidence": 0.0128
+        },
+        {
+          "action_unit": "AU37 Lip Wipe",
+          "evidence": 0.0106
+        },
+        {
+          "action_unit": "AU38 Nostril Dilate",
+          "evidence": 0.0367
+        },
+        {
+          "action_unit": "AU43 Eye Closure",
+          "evidence": 0.1168
+        },
+        {
+          "action_unit": "AU53 Head Up",
+          "evidence": 0.0661
+        },
+        {
+          "action_unit": "AU54 Head Down",
+          "evidence": 0.1041
+        },
+        {
+          "action_unit": "Hand over Mouth",
+          "evidence": 0.0103
+        },
+        {
+          "action_unit": "Hand over Eyes",
+          "evidence": 0.0091
+        },
+        {
+          "action_unit": "Hand over Forehead",
+          "evidence": 0.0377
+        },
+        {
+          "action_unit": "Hand over Face",
+          "evidence": 0.0167
+        },
+        {
+          "action_unit": "Hand touching Face / Head",
+          "evidence": 0.1511
+        }
+      ],
+      "facs_count": 36,
+      "descriptions": [
+        {
+          "name": "Beaming",
+          "score": 0.0235
+        },
+        {
+          "name": "Biting lip",
+          "score": 0.0169
+        },
+        {
+          "name": "Cheering",
+          "score": 0.0085
+        },
+        {
+          "name": "Cringe",
+          "score": 0.039
+        },
+        {
+          "name": "Cry",
+          "score": 0.0483
+        },
+        {
+          "name": "Eyes closed",
+          "score": 0.0711
+        },
+        {
+          "name": "Face in hands",
+          "score": 0.0692
+        },
+        {
+          "name": "Frown",
+          "score": 0.1193
+        },
+        {
+          "name": "Gasp",
+          "score": 0.022
+        },
+        {
+          "name": "Glare",
+          "score": 0.0947
+        },
+        {
+          "name": "Glaring",
+          "score": 0.1099
+        },
+        {
+          "name": "Grimace",
+          "score": 0.0711
+        },
+        {
+          "name": "Grin",
+          "score": 0.0256
+        },
+        {
+          "name": "Jaw drop",
+          "score": 0.0238
+        },
+        {
+          "name": "Laugh",
+          "score": 0.0246
+        },
+        {
+          "name": "Licking lip",
+          "score": 0.0034
+        },
+        {
+          "name": "Pout",
+          "score": 0.0539
+        },
+        {
+          "name": "Scowl",
+          "score": 0.0736
+        },
+        {
+          "name": "Smile",
+          "score": 0.0858
+        },
+        {
+          "name": "Smirk",
+          "score": 0.0425
+        },
+        {
+          "name": "Snarl",
+          "score": 0.0192
+        },
+        {
+          "name": "Squint",
+          "score": 0.0551
+        },
+        {
+          "name": "Sulking",
+          "score": 0.0579
+        },
+        {
+          "name": "Tongue out",
+          "score": -0.0018
+        },
+        {
+          "name": "Wide-eyed",
+          "score": 0.0909
+        },
+        {
+          "name": "Wince",
+          "score": 0.0268
+        },
+        {
+          "name": "Wrinkled nose",
+          "score": 0.0195
+        }
+      ],
+      "frame_number": 0,
+      "frame_time": null,
+      "detection_confidence": 0.9999,
+      "capture_timestamp": 1763964686.0729487,
+      "analysis_timestamp": 1763964686.5921931
+    },
+    {
+      "face_id": "face_0",
+      "bounding_box": {
+        "x": 327.52392578125,
+        "y": 4.193506240844727,
+        "width": 132.7247314453125,
+        "height": 177.51700401306152
+      },
+      "emotions": {
+        "top_3": [
+          {
+            "name": "Concentration",
+            "score": 0.4737
+          },
+          {
+            "name": "Calmness",
+            "score": 0.4613
+          },
+          {
+            "name": "Boredom",
+            "score": 0.429
+          }
+        ],
+        "all_emotions": [
+          {
+            "name": "Concentration",
+            "score": 0.4737
+          },
+          {
+            "name": "Calmness",
+            "score": 0.4613
+          },
+          {
+            "name": "Boredom",
+            "score": 0.429
+          },
+          {
+            "name": "Confusion",
+            "score": 0.4239
+          },
+          {
+            "name": "Doubt",
+            "score": 0.3503
+          },
+          {
+            "name": "Disappointment",
+            "score": 0.327
+          },
+          {
+            "name": "Interest",
+            "score": 0.3006
+          },
+          {
+            "name": "Tiredness",
+            "score": 0.2777
+          },
+          {
+            "name": "Sadness",
+            "score": 0.2442
+          },
+          {
+            "name": "Contemplation",
+            "score": 0.2318
+          },
+          {
+            "name": "Distress",
+            "score": 0.2134
+          },
+          {
+            "name": "Awkwardness",
+            "score": 0.2062
+          },
+          {
+            "name": "Contempt",
+            "score": 0.1811
+          },
+          {
+            "name": "Realization",
+            "score": 0.1717
+          },
+          {
+            "name": "Anxiety",
+            "score": 0.1702
+          },
+          {
+            "name": "Determination",
+            "score": 0.1359
+          },
+          {
+            "name": "Entrancement",
+            "score": 0.1314
+          },
+          {
+            "name": "Amusement",
+            "score": 0.1304
+          },
+          {
+            "name": "Contentment",
+            "score": 0.1299
+          },
+          {
+            "name": "Pain",
+            "score": 0.1264
+          },
+          {
+            "name": "Satisfaction",
+            "score": 0.1158
+          },
+          {
+            "name": "Fear",
+            "score": 0.1101
+          },
+          {
+            "name": "Embarrassment",
+            "score": 0.1057
+          },
+          {
+            "name": "Awe",
+            "score": 0.1029
+          },
+          {
+            "name": "Admiration",
+            "score": 0.0984
+          },
+          {
+            "name": "Anger",
+            "score": 0.0968
+          },
+          {
+            "name": "Disgust",
+            "score": 0.0966
+          },
+          {
+            "name": "Empathic Pain",
+            "score": 0.0943
+          },
+          {
+            "name": "Guilt",
+            "score": 0.0923
+          },
+          {
+            "name": "Joy",
+            "score": 0.0895
+          },
+          {
+            "name": "Love",
+            "score": 0.089
+          },
+          {
+            "name": "Relief",
+            "score": 0.081
+          },
+          {
+            "name": "Shame",
+            "score": 0.0799
+          },
+          {
+            "name": "Adoration",
+            "score": 0.0722
+          },
+          {
+            "name": "Surprise (negative)",
+            "score": 0.0714
+          },
+          {
+            "name": "Nostalgia",
+            "score": 0.0703
+          },
+          {
+            "name": "Sympathy",
+            "score": 0.0692
+          },
+          {
+            "name": "Aesthetic Appreciation",
+            "score": 0.0687
+          },
+          {
+            "name": "Pride",
+            "score": 0.0684
+          },
+          {
+            "name": "Excitement",
+            "score": 0.0664
+          },
+          {
+            "name": "Surprise (positive)",
+            "score": 0.0587
+          },
+          {
+            "name": "Desire",
+            "score": 0.0545
+          },
+          {
+            "name": "Craving",
+            "score": 0.0536
+          },
+          {
+            "name": "Horror",
+            "score": 0.0517
+          },
+          {
+            "name": "Envy",
+            "score": 0.0503
+          },
+          {
+            "name": "Romance",
+            "score": 0.0433
+          },
+          {
+            "name": "Ecstasy",
+            "score": 0.0336
+          },
+          {
+            "name": "Triumph",
+            "score": 0.0318
+          }
+        ],
+        "count": 48
+      },
+      "facs": [
+        {
+          "action_unit": "AU1 Inner Brow Raise",
+          "evidence": 0.3955
+        },
+        {
+          "action_unit": "AU2 Outer Brow Raise",
+          "evidence": 0.2493
+        },
+        {
+          "action_unit": "AU4 Brow Lowerer",
+          "evidence": 0.4707
+        },
+        {
+          "action_unit": "AU5 Upper Lid Raise",
+          "evidence": 0.2531
+        },
+        {
+          "action_unit": "AU6 Cheek Raise",
+          "evidence": 0.1254
+        },
+        {
+          "action_unit": "AU7 Lids Tight",
+          "evidence": 0.2637
+        },
+        {
+          "action_unit": "AU9 Nose Wrinkle",
+          "evidence": 0.0421
+        },
+        {
+          "action_unit": "AU10 Upper Lip Raiser",
+          "evidence": 0.0777
+        },
+        {
+          "action_unit": "AU11 Nasolabial Furrow Deepener",
+          "evidence": 0.0341
+        },
+        {
+          "action_unit": "AU12 Lip Corner Puller",
+          "evidence": 0.1671
+        },
+        {
+          "action_unit": "AU14 Dimpler",
+          "evidence": 0.0524
+        },
+        {
+          "action_unit": "AU15 Lip Corner Depressor",
+          "evidence": 0.0891
+        },
+        {
+          "action_unit": "AU16 Lower Lip Depress",
+          "evidence": 0.034
+        },
+        {
+          "action_unit": "AU17 Chin Raiser",
+          "evidence": 0.2094
+        },
+        {
+          "action_unit": "AU18 Lip Pucker",
+          "evidence": 0.0299
+        },
+        {
+          "action_unit": "AU19 Tongue Show",
+          "evidence": 0.0179
+        },
+        {
+          "action_unit": "AU20 Lip Stretch",
+          "evidence": 0.0337
+        },
+        {
+          "action_unit": "AU22 Lip Funneler",
+          "evidence": 0.0241
+        },
+        {
+          "action_unit": "AU23 Lip Tightener",
+          "evidence": 0.1223
+        },
+        {
+          "action_unit": "AU24 Lip Presser",
+          "evidence": 0.119
+        },
+        {
+          "action_unit": "AU25 Lips Part",
+          "evidence": 0.4167
+        },
+        {
+          "action_unit": "AU26 Jaw Drop",
+          "evidence": 0.3256
+        },
+        {
+          "action_unit": "AU27 Mouth Stretch",
+          "evidence": 0.0429
+        },
+        {
+          "action_unit": "AU28 Lips Suck",
+          "evidence": 0.0161
+        },
+        {
+          "action_unit": "AU32 Bite",
+          "evidence": 0.0264
+        },
+        {
+          "action_unit": "AU34 Puff",
+          "evidence": 0.0127
+        },
+        {
+          "action_unit": "AU37 Lip Wipe",
+          "evidence": 0.0111
+        },
+        {
+          "action_unit": "AU38 Nostril Dilate",
+          "evidence": 0.0379
+        },
+        {
+          "action_unit": "AU43 Eye Closure",
+          "evidence": 0.1228
+        },
+        {
+          "action_unit": "AU53 Head Up",
+          "evidence": 0.0686
+        },
+        {
+          "action_unit": "AU54 Head Down",
+          "evidence": 0.0969
+        },
+        {
+          "action_unit": "Hand over Mouth",
+          "evidence": 0.0099
+        },
+        {
+          "action_unit": "Hand over Eyes",
+          "evidence": 0.0092
+        },
+        {
+          "action_unit": "Hand over Forehead",
+          "evidence": 0.036
+        },
+        {
+          "action_unit": "Hand over Face",
+          "evidence": 0.0171
+        },
+        {
+          "action_unit": "Hand touching Face / Head",
+          "evidence": 0.1421
+        }
+      ],
+      "facs_count": 36,
+      "descriptions": [
+        {
+          "name": "Beaming",
+          "score": 0.0227
+        },
+        {
+          "name": "Biting lip",
+          "score": 0.0184
+        },
+        {
+          "name": "Cheering",
+          "score": 0.0075
+        },
+        {
+          "name": "Cringe",
+          "score": 0.0405
+        },
+        {
+          "name": "Cry",
+          "score": 0.0468
+        },
+        {
+          "name": "Eyes closed",
+          "score": 0.0646
+        },
+        {
+          "name": "Face in hands",
+          "score": 0.0718
+        },
+        {
+          "name": "Frown",
+          "score": 0.1192
+        },
+        {
+          "name": "Gasp",
+          "score": 0.0225
+        },
+        {
+          "name": "Glare",
+          "score": 0.0953
+        },
+        {
+          "name": "Glaring",
+          "score": 0.1093
+        },
+        {
+          "name": "Grimace",
+          "score": 0.0716
+        },
+        {
+          "name": "Grin",
+          "score": 0.0253
+        },
+        {
+          "name": "Jaw drop",
+          "score": 0.0236
+        },
+        {
+          "name": "Laugh",
+          "score": 0.0239
+        },
+        {
+          "name": "Licking lip",
+          "score": 0.0038
+        },
+        {
+          "name": "Pout",
+          "score": 0.0546
+        },
+        {
+          "name": "Scowl",
+          "score": 0.0729
+        },
+        {
+          "name": "Smile",
+          "score": 0.0841
+        },
+        {
+          "name": "Smirk",
+          "score": 0.0439
+        },
+        {
+          "name": "Snarl",
+          "score": 0.0191
+        },
+        {
+          "name": "Squint",
+          "score": 0.0541
+        },
+        {
+          "name": "Sulking",
+          "score": 0.0584
+        },
+        {
+          "name": "Tongue out",
+          "score": -0.001
+        },
+        {
+          "name": "Wide-eyed",
+          "score": 0.095
+        },
+        {
+          "name": "Wince",
+          "score": 0.0274
+        },
+        {
+          "name": "Wrinkled nose",
+          "score": 0.0197
+        }
+      ],
+      "frame_number": 0,
+      "frame_time": null,
+      "detection_confidence": 0.9999,
+      "capture_timestamp": 1763964686.105775,
+      "analysis_timestamp": 1763964686.806122
+    },
+    {
+      "face_id": "face_0",
+      "bounding_box": {
+        "x": 326.86566162109375,
+        "y": 4.017147064208984,
+        "width": 133.56024169921875,
+        "height": 177.4282112121582
+      },
+      "emotions": {
+        "top_3": [
+          {
+            "name": "Concentration",
+            "score": 0.4895
+          },
+          {
+            "name": "Calmness",
+            "score": 0.473
+          },
+          {
+            "name": "Boredom",
+            "score": 0.4406
+          }
+        ],
+        "all_emotions": [
+          {
+            "name": "Concentration",
+            "score": 0.4895
+          },
+          {
+            "name": "Calmness",
+            "score": 0.473
+          },
+          {
+            "name": "Boredom",
+            "score": 0.4406
+          },
+          {
+            "name": "Confusion",
+            "score": 0.4217
+          },
+          {
+            "name": "Doubt",
+            "score": 0.355
+          },
+          {
+            "name": "Disappointment",
+            "score": 0.3268
+          },
+          {
+            "name": "Interest",
+            "score": 0.3025
+          },
+          {
+            "name": "Tiredness",
+            "score": 0.2727
+          },
+          {
+            "name": "Sadness",
+            "score": 0.2525
+          },
+          {
+            "name": "Contemplation",
+            "score": 0.2372
+          },
+          {
+            "name": "Distress",
+            "score": 0.2076
+          },
+          {
+            "name": "Awkwardness",
+            "score": 0.2035
+          },
+          {
+            "name": "Contempt",
+            "score": 0.1904
+          },
+          {
+            "name": "Realization",
+            "score": 0.1662
+          },
+          {
+            "name": "Anxiety",
+            "score": 0.166
+          },
+          {
+            "name": "Determination",
+            "score": 0.1404
+          },
+          {
+            "name": "Entrancement",
+            "score": 0.1328
+          },
+          {
+            "name": "Contentment",
+            "score": 0.1284
+          },
+          {
+            "name": "Pain",
+            "score": 0.1261
+          },
+          {
+            "name": "Amusement",
+            "score": 0.1225
+          },
+          {
+            "name": "Satisfaction",
+            "score": 0.1109
+          },
+          {
+            "name": "Fear",
+            "score": 0.1076
+          },
+          {
+            "name": "Embarrassment",
+            "score": 0.1019
+          },
+          {
+            "name": "Disgust",
+            "score": 0.1011
+          },
+          {
+            "name": "Anger",
+            "score": 0.1007
+          },
+          {
+            "name": "Awe",
+            "score": 0.0991
+          },
+          {
+            "name": "Admiration",
+            "score": 0.097
+          },
+          {
+            "name": "Empathic Pain",
+            "score": 0.0951
+          },
+          {
+            "name": "Guilt",
+            "score": 0.0915
+          },
+          {
+            "name": "Love",
+            "score": 0.0857
+          },
+          {
+            "name": "Joy",
+            "score": 0.0831
+          },
+          {
+            "name": "Shame",
+            "score": 0.079
+          },
+          {
+            "name": "Relief",
+            "score": 0.0743
+          },
+          {
+            "name": "Nostalgia",
+            "score": 0.0712
+          },
+          {
+            "name": "Adoration",
+            "score": 0.0706
+          },
+          {
+            "name": "Sympathy",
+            "score": 0.0701
+          },
+          {
+            "name": "Aesthetic Appreciation",
+            "score": 0.0689
+          },
+          {
+            "name": "Pride",
+            "score": 0.0681
+          },
+          {
+            "name": "Surprise (negative)",
+            "score": 0.0676
+          },
+          {
+            "name": "Excitement",
+            "score": 0.0616
+          },
+          {
+            "name": "Surprise (positive)",
+            "score": 0.0544
+          },
+          {
+            "name": "Craving",
+            "score": 0.0541
+          },
+          {
+            "name": "Desire",
+            "score": 0.0533
+          },
+          {
+            "name": "Envy",
+            "score": 0.0526
+          },
+          {
+            "name": "Horror",
+            "score": 0.0495
+          },
+          {
+            "name": "Romance",
+            "score": 0.0421
+          },
+          {
+            "name": "Ecstasy",
+            "score": 0.0314
+          },
+          {
+            "name": "Triumph",
+            "score": 0.0306
+          }
+        ],
+        "count": 48
+      },
+      "facs": [
+        {
+          "action_unit": "AU1 Inner Brow Raise",
+          "evidence": 0.3721
+        },
+        {
+          "action_unit": "AU2 Outer Brow Raise",
+          "evidence": 0.2326
+        },
+        {
+          "action_unit": "AU4 Brow Lowerer",
+          "evidence": 0.4742
+        },
+        {
+          "action_unit": "AU5 Upper Lid Raise",
+          "evidence": 0.2487
+        },
+        {
+          "action_unit": "AU6 Cheek Raise",
+          "evidence": 0.124
+        },
+        {
+          "action_unit": "AU7 Lids Tight",
+          "evidence": 0.2648
+        },
+        {
+          "action_unit": "AU9 Nose Wrinkle",
+          "evidence": 0.0427
+        },
+        {
+          "action_unit": "AU10 Upper Lip Raiser",
+          "evidence": 0.076
+        },
+        {
+          "action_unit": "AU11 Nasolabial Furrow Deepener",
+          "evidence": 0.0341
+        },
+        {
+          "action_unit": "AU12 Lip Corner Puller",
+          "evidence": 0.1619
+        },
+        {
+          "action_unit": "AU14 Dimpler",
+          "evidence": 0.0497
+        },
+        {
+          "action_unit": "AU15 Lip Corner Depressor",
+          "evidence": 0.0869
+        },
+        {
+          "action_unit": "AU16 Lower Lip Depress",
+          "evidence": 0.0332
+        },
+        {
+          "action_unit": "AU17 Chin Raiser",
+          "evidence": 0.2064
+        },
+        {
+          "action_unit": "AU18 Lip Pucker",
+          "evidence": 0.029
+        },
+        {
+          "action_unit": "AU19 Tongue Show",
+          "evidence": 0.0179
+        },
+        {
+          "action_unit": "AU20 Lip Stretch",
+          "evidence": 0.032
+        },
+        {
+          "action_unit": "AU22 Lip Funneler",
+          "evidence": 0.0229
+        },
+        {
+          "action_unit": "AU23 Lip Tightener",
+          "evidence": 0.1295
+        },
+        {
+          "action_unit": "AU24 Lip Presser",
+          "evidence": 0.1218
+        },
+        {
+          "action_unit": "AU25 Lips Part",
+          "evidence": 0.4095
+        },
+        {
+          "action_unit": "AU26 Jaw Drop",
+          "evidence": 0.3157
+        },
+        {
+          "action_unit": "AU27 Mouth Stretch",
+          "evidence": 0.0412
+        },
+        {
+          "action_unit": "AU28 Lips Suck",
+          "evidence": 0.0161
+        },
+        {
+          "action_unit": "AU32 Bite",
+          "evidence": 0.0256
+        },
+        {
+          "action_unit": "AU34 Puff",
+          "evidence": 0.0128
+        },
+        {
+          "action_unit": "AU37 Lip Wipe",
+          "evidence": 0.0109
+        },
+        {
+          "action_unit": "AU38 Nostril Dilate",
+          "evidence": 0.0374
+        },
+        {
+          "action_unit": "AU43 Eye Closure",
+          "evidence": 0.1185
+        },
+        {
+          "action_unit": "AU53 Head Up",
+          "evidence": 0.0686
+        },
+        {
+          "action_unit": "AU54 Head Down",
+          "evidence": 0.0944
+        },
+        {
+          "action_unit": "Hand over Mouth",
+          "evidence": 0.0099
+        },
+        {
+          "action_unit": "Hand over Eyes",
+          "evidence": 0.0085
+        },
+        {
+          "action_unit": "Hand over Forehead",
+          "evidence": 0.0318
+        },
+        {
+          "action_unit": "Hand over Face",
+          "evidence": 0.016
+        },
+        {
+          "action_unit": "Hand touching Face / Head",
+          "evidence": 0.134
+        }
+      ],
+      "facs_count": 36,
+      "descriptions": [
+        {
+          "name": "Beaming",
+          "score": 0.0226
+        },
+        {
+          "name": "Biting lip",
+          "score": 0.018
+        },
+        {
+          "name": "Cheering",
+          "score": 0.0081
+        },
+        {
+          "name": "Cringe",
+          "score": 0.0372
+        },
+        {
+          "name": "Cry",
+          "score": 0.0481
+        },
+        {
+          "name": "Eyes closed",
+          "score": 0.0688
+        },
+        {
+          "name": "Face in hands",
+          "score": 0.0647
+        },
+        {
+          "name": "Frown",
+          "score": 0.1218
+        },
+        {
+          "name": "Gasp",
+          "score": 0.021
+        },
+        {
+          "name": "Glare",
+          "score": 0.0973
+        },
+        {
+          "name": "Glaring",
+          "score": 0.1124
+        },
+        {
+          "name": "Grimace",
+          "score": 0.0694
+        },
+        {
+          "name": "Grin",
+          "score": 0.0241
+        },
+        {
+          "name": "Jaw drop",
+          "score": 0.024
+        },
+        {
+          "name": "Laugh",
+          "score": 0.0236
+        },
+        {
+          "name": "Licking lip",
+          "score": 0.0023
+        },
+        {
+          "name": "Pout",
+          "score": 0.0552
+        },
+        {
+          "name": "Scowl",
+          "score": 0.0748
+        },
+        {
+          "name": "Smile",
+          "score": 0.0821
+        },
+        {
+          "name": "Smirk",
+          "score": 0.0415
+        },
+        {
+          "name": "Snarl",
+          "score": 0.019
+        },
+        {
+          "name": "Squint",
+          "score": 0.0559
+        },
+        {
+          "name": "Sulking",
+          "score": 0.0587
+        },
+        {
+          "name": "Tongue out",
+          "score": -0.0023
+        },
+        {
+          "name": "Wide-eyed",
+          "score": 0.091
+        },
+        {
+          "name": "Wince",
+          "score": 0.0248
+        },
+        {
+          "name": "Wrinkled nose",
+          "score": 0.0187
+        }
+      ],
+      "frame_number": 0,
+      "frame_time": null,
+      "detection_confidence": 0.9999,
+      "capture_timestamp": 1763964686.1340125,
+      "analysis_timestamp": 1763964687.0218983
+    },
+    {
+      "face_id": "face_0",
+      "bounding_box": {
+        "x": 326.5467224121094,
+        "y": 3.9406700134277344,
+        "width": 133.67449951171875,
+        "height": 177.51741409301758
+      },
+      "emotions": {
+        "top_3": [
+          {
+            "name": "Concentration",
+            "score": 0.497
+          },
+          {
+            "name": "Calmness",
+            "score": 0.4699
+          },
+          {
+            "name": "Boredom",
+            "score": 0.4468
+          }
+        ],
+        "all_emotions": [
+          {
+            "name": "Concentration",
+            "score": 0.497
+          },
+          {
+            "name": "Calmness",
+            "score": 0.4699
+          },
+          {
+            "name": "Boredom",
+            "score": 0.4468
+          },
+          {
+            "name": "Confusion",
+            "score": 0.4306
+          },
+          {
+            "name": "Doubt",
+            "score": 0.3616
+          },
+          {
+            "name": "Disappointment",
+            "score": 0.3286
+          },
+          {
+            "name": "Interest",
+            "score": 0.2989
+          },
+          {
+            "name": "Tiredness",
+            "score": 0.2758
+          },
+          {
+            "name": "Sadness",
+            "score": 0.254
+          },
+          {
+            "name": "Contemplation",
+            "score": 0.2405
+          },
+          {
+            "name": "Distress",
+            "score": 0.2101
+          },
+          {
+            "name": "Awkwardness",
+            "score": 0.2019
+          },
+          {
+            "name": "Contempt",
+            "score": 0.1888
+          },
+          {
+            "name": "Anxiety",
+            "score": 0.1695
+          },
+          {
+            "name": "Realization",
+            "score": 0.1684
+          },
+          {
+            "name": "Determination",
+            "score": 0.1421
+          },
+          {
+            "name": "Entrancement",
+            "score": 0.1343
+          },
+          {
+            "name": "Pain",
+            "score": 0.1247
+          },
+          {
+            "name": "Contentment",
+            "score": 0.1229
+          },
+          {
+            "name": "Amusement",
+            "score": 0.116
+          },
+          {
+            "name": "Fear",
+            "score": 0.1101
+          },
+          {
+            "name": "Satisfaction",
+            "score": 0.1046
+          },
+          {
+            "name": "Anger",
+            "score": 0.1015
+          },
+          {
+            "name": "Embarrassment",
+            "score": 0.1012
+          },
+          {
+            "name": "Awe",
+            "score": 0.101
+          },
+          {
+            "name": "Disgust",
+            "score": 0.0996
+          },
+          {
+            "name": "Empathic Pain",
+            "score": 0.0953
+          },
+          {
+            "name": "Admiration",
+            "score": 0.0944
+          },
+          {
+            "name": "Guilt",
+            "score": 0.0921
+          },
+          {
+            "name": "Love",
+            "score": 0.0799
+          },
+          {
+            "name": "Shame",
+            "score": 0.0784
+          },
+          {
+            "name": "Joy",
+            "score": 0.0768
+          },
+          {
+            "name": "Relief",
+            "score": 0.0727
+          },
+          {
+            "name": "Nostalgia",
+            "score": 0.0702
+          },
+          {
+            "name": "Surprise (negative)",
+            "score": 0.0699
+          },
+          {
+            "name": "Sympathy",
+            "score": 0.0696
+          },
+          {
+            "name": "Aesthetic Appreciation",
+            "score": 0.0678
+          },
+          {
+            "name": "Adoration",
+            "score": 0.0671
+          },
+          {
+            "name": "Pride",
+            "score": 0.066
+          },
+          {
+            "name": "Excitement",
+            "score": 0.0587
+          },
+          {
+            "name": "Surprise (positive)",
+            "score": 0.0557
+          },
+          {
+            "name": "Craving",
+            "score": 0.0535
+          },
+          {
+            "name": "Envy",
+            "score": 0.0526
+          },
+          {
+            "name": "Desire",
+            "score": 0.0517
+          },
+          {
+            "name": "Horror",
+            "score": 0.0505
+          },
+          {
+            "name": "Romance",
+            "score": 0.0403
+          },
+          {
+            "name": "Ecstasy",
+            "score": 0.0302
+          },
+          {
+            "name": "Triumph",
+            "score": 0.0295
+          }
+        ],
+        "count": 48
+      },
+      "facs": [
+        {
+          "action_unit": "AU1 Inner Brow Raise",
+          "evidence": 0.3806
+        },
+        {
+          "action_unit": "AU2 Outer Brow Raise",
+          "evidence": 0.24
+        },
+        {
+          "action_unit": "AU4 Brow Lowerer",
+          "evidence": 0.5058
+        },
+        {
+          "action_unit": "AU5 Upper Lid Raise",
+          "evidence": 0.2704
+        },
+        {
+          "action_unit": "AU6 Cheek Raise",
+          "evidence": 0.1173
+        },
+        {
+          "action_unit": "AU7 Lids Tight",
+          "evidence": 0.2682
+        },
+        {
+          "action_unit": "AU9 Nose Wrinkle",
+          "evidence": 0.0414
+        },
+        {
+          "action_unit": "AU10 Upper Lip Raiser",
+          "evidence": 0.0799
+        },
+        {
+          "action_unit": "AU11 Nasolabial Furrow Deepener",
+          "evidence": 0.0365
+        },
+        {
+          "action_unit": "AU12 Lip Corner Puller",
+          "evidence": 0.1442
+        },
+        {
+          "action_unit": "AU14 Dimpler",
+          "evidence": 0.0511
+        },
+        {
+          "action_unit": "AU15 Lip Corner Depressor",
+          "evidence": 0.0902
+        },
+        {
+          "action_unit": "AU16 Lower Lip Depress",
+          "evidence": 0.0332
+        },
+        {
+          "action_unit": "AU17 Chin Raiser",
+          "evidence": 0.2117
+        },
+        {
+          "action_unit": "AU18 Lip Pucker",
+          "evidence": 0.0297
+        },
+        {
+          "action_unit": "AU19 Tongue Show",
+          "evidence": 0.0157
+        },
+        {
+          "action_unit": "AU20 Lip Stretch",
+          "evidence": 0.0306
+        },
+        {
+          "action_unit": "AU22 Lip Funneler",
+          "evidence": 0.0236
+        },
+        {
+          "action_unit": "AU23 Lip Tightener",
+          "evidence": 0.1263
+        },
+        {
+          "action_unit": "AU24 Lip Presser",
+          "evidence": 0.1269
+        },
+        {
+          "action_unit": "AU25 Lips Part",
+          "evidence": 0.3941
+        },
+        {
+          "action_unit": "AU26 Jaw Drop",
+          "evidence": 0.3038
+        },
+        {
+          "action_unit": "AU27 Mouth Stretch",
+          "evidence": 0.0383
+        },
+        {
+          "action_unit": "AU28 Lips Suck",
+          "evidence": 0.0151
+        },
+        {
+          "action_unit": "AU32 Bite",
+          "evidence": 0.024
+        },
+        {
+          "action_unit": "AU34 Puff",
+          "evidence": 0.0126
+        },
+        {
+          "action_unit": "AU37 Lip Wipe",
+          "evidence": 0.0099
+        },
+        {
+          "action_unit": "AU38 Nostril Dilate",
+          "evidence": 0.0368
+        },
+        {
+          "action_unit": "AU43 Eye Closure",
+          "evidence": 0.1009
+        },
+        {
+          "action_unit": "AU53 Head Up",
+          "evidence": 0.0684
+        },
+        {
+          "action_unit": "AU54 Head Down",
+          "evidence": 0.0977
+        },
+        {
+          "action_unit": "Hand over Mouth",
+          "evidence": 0.01
+        },
+        {
+          "action_unit": "Hand over Eyes",
+          "evidence": 0.0088
+        },
+        {
+          "action_unit": "Hand over Forehead",
+          "evidence": 0.0395
+        },
+        {
+          "action_unit": "Hand over Face",
+          "evidence": 0.016
+        },
+        {
+          "action_unit": "Hand touching Face / Head",
+          "evidence": 0.1489
+        }
+      ],
+      "facs_count": 36,
+      "descriptions": [
+        {
+          "name": "Beaming",
+          "score": 0.0236
+        },
+        {
+          "name": "Biting lip",
+          "score": 0.0157
+        },
+        {
+          "name": "Cheering",
+          "score": 0.0074
+        },
+        {
+          "name": "Cringe",
+          "score": 0.0382
+        },
+        {
+          "name": "Cry",
+          "score": 0.0495
+        },
+        {
+          "name": "Eyes closed",
+          "score": 0.0768
+        },
+        {
+          "name": "Face in hands",
+          "score": 0.0773
+        },
+        {
+          "name": "Frown",
+          "score": 0.121
+        },
+        {
+          "name": "Gasp",
+          "score": 0.0221
+        },
+        {
+          "name": "Glare",
+          "score": 0.094
+        },
+        {
+          "name": "Glaring",
+          "score": 0.1083
+        },
+        {
+          "name": "Grimace",
+          "score": 0.0693
+        },
+        {
+          "name": "Grin",
+          "score": 0.0244
+        },
+        {
+          "name": "Jaw drop",
+          "score": 0.0241
+        },
+        {
+          "name": "Laugh",
+          "score": 0.0252
+        },
+        {
+          "name": "Licking lip",
+          "score": 0.0028
+        },
+        {
+          "name": "Pout",
+          "score": 0.0559
+        },
+        {
+          "name": "Scowl",
+          "score": 0.0723
+        },
+        {
+          "name": "Smile",
+          "score": 0.083
+        },
+        {
+          "name": "Smirk",
+          "score": 0.0406
+        },
+        {
+          "name": "Snarl",
+          "score": 0.0179
+        },
+        {
+          "name": "Squint",
+          "score": 0.0539
+        },
+        {
+          "name": "Sulking",
+          "score": 0.0611
+        },
+        {
+          "name": "Tongue out",
+          "score": -0.0025
+        },
+        {
+          "name": "Wide-eyed",
+          "score": 0.0935
+        },
+        {
+          "name": "Wince",
+          "score": 0.0258
+        },
+        {
+          "name": "Wrinkled nose",
+          "score": 0.0186
+        }
+      ],
+      "frame_number": 0,
+      "frame_time": null,
+      "detection_confidence": 0.9999,
+      "capture_timestamp": 1763964686.1781895,
+      "analysis_timestamp": 1763964687.235415
+    },
+    {
+      "face_id": "face_0",
+      "bounding_box": {
+        "x": 327.2711181640625,
+        "y": 4.368165969848633,
+        "width": 133.33499145507812,
+        "height": 176.90923881530762
+      },
+      "emotions": {
+        "top_3": [
+          {
+            "name": "Concentration",
+            "score": 0.4749
+          },
+          {
+            "name": "Calmness",
+            "score": 0.4622
+          },
+          {
+            "name": "Boredom",
+            "score": 0.4356
+          }
+        ],
+        "all_emotions": [
+          {
+            "name": "Concentration",
+            "score": 0.4749
+          },
+          {
+            "name": "Calmness",
+            "score": 0.4622
+          },
+          {
+            "name": "Boredom",
+            "score": 0.4356
+          },
+          {
+            "name": "Confusion",
+            "score": 0.4255
+          },
+          {
+            "name": "Doubt",
+            "score": 0.3527
+          },
+          {
+            "name": "Disappointment",
+            "score": 0.336
+          },
+          {
+            "name": "Interest",
+            "score": 0.2937
+          },
+          {
+            "name": "Tiredness",
+            "score": 0.2878
+          },
+          {
+            "name": "Sadness",
+            "score": 0.2474
+          },
+          {
+            "name": "Contemplation",
+            "score": 0.2341
+          },
+          {
+            "name": "Distress",
+            "score": 0.2197
+          },
+          {
+            "name": "Awkwardness",
+            "score": 0.2053
+          },
+          {
+            "name": "Contempt",
+            "score": 0.1795
+          },
+          {
+            "name": "Anxiety",
+            "score": 0.175
+          },
+          {
+            "name": "Realization",
+            "score": 0.1737
+          },
+          {
+            "name": "Determination",
+            "score": 0.1358
+          },
+          {
+            "name": "Entrancement",
+            "score": 0.1301
+          },
+          {
+            "name": "Contentment",
+            "score": 0.1284
+          },
+          {
+            "name": "Pain",
+            "score": 0.1275
+          },
+          {
+            "name": "Amusement",
+            "score": 0.1261
+          },
+          {
+            "name": "Satisfaction",
+            "score": 0.1135
+          },
+          {
+            "name": "Fear",
+            "score": 0.1093
+          },
+          {
+            "name": "Embarrassment",
+            "score": 0.1078
+          },
+          {
+            "name": "Awe",
+            "score": 0.1005
+          },
+          {
+            "name": "Anger",
+            "score": 0.0968
+          },
+          {
+            "name": "Admiration",
+            "score": 0.0961
+          },
+          {
+            "name": "Guilt",
+            "score": 0.0949
+          },
+          {
+            "name": "Empathic Pain",
+            "score": 0.0949
+          },
+          {
+            "name": "Disgust",
+            "score": 0.0944
+          },
+          {
+            "name": "Love",
+            "score": 0.0864
+          },
+          {
+            "name": "Joy",
+            "score": 0.0861
+          },
+          {
+            "name": "Relief",
+            "score": 0.083
+          },
+          {
+            "name": "Shame",
+            "score": 0.0819
+          },
+          {
+            "name": "Surprise (negative)",
+            "score": 0.0702
+          },
+          {
+            "name": "Adoration",
+            "score": 0.0702
+          },
+          {
+            "name": "Nostalgia",
+            "score": 0.0701
+          },
+          {
+            "name": "Sympathy",
+            "score": 0.0689
+          },
+          {
+            "name": "Pride",
+            "score": 0.0677
+          },
+          {
+            "name": "Aesthetic Appreciation",
+            "score": 0.0675
+          },
+          {
+            "name": "Excitement",
+            "score": 0.0637
+          },
+          {
+            "name": "Surprise (positive)",
+            "score": 0.0571
+          },
+          {
+            "name": "Desire",
+            "score": 0.0528
+          },
+          {
+            "name": "Craving",
+            "score": 0.0522
+          },
+          {
+            "name": "Horror",
+            "score": 0.0507
+          },
+          {
+            "name": "Envy",
+            "score": 0.0494
+          },
+          {
+            "name": "Romance",
+            "score": 0.0425
+          },
+          {
+            "name": "Ecstasy",
+            "score": 0.0328
+          },
+          {
+            "name": "Triumph",
+            "score": 0.0311
+          }
+        ],
+        "count": 48
+      },
+      "facs": [
+        {
+          "action_unit": "AU1 Inner Brow Raise",
+          "evidence": 0.4044
+        },
+        {
+          "action_unit": "AU2 Outer Brow Raise",
+          "evidence": 0.2586
+        },
+        {
+          "action_unit": "AU4 Brow Lowerer",
+          "evidence": 0.4716
+        },
+        {
+          "action_unit": "AU5 Upper Lid Raise",
+          "evidence": 0.2722
+        },
+        {
+          "action_unit": "AU6 Cheek Raise",
+          "evidence": 0.1225
+        },
+        {
+          "action_unit": "AU7 Lids Tight",
+          "evidence": 0.2595
+        },
+        {
+          "action_unit": "AU9 Nose Wrinkle",
+          "evidence": 0.0404
+        },
+        {
+          "action_unit": "AU10 Upper Lip Raiser",
+          "evidence": 0.0766
+        },
+        {
+          "action_unit": "AU11 Nasolabial Furrow Deepener",
+          "evidence": 0.0351
+        },
+        {
+          "action_unit": "AU12 Lip Corner Puller",
+          "evidence": 0.1663
+        },
+        {
+          "action_unit": "AU14 Dimpler",
+          "evidence": 0.0549
+        },
+        {
+          "action_unit": "AU15 Lip Corner Depressor",
+          "evidence": 0.0901
+        },
+        {
+          "action_unit": "AU16 Lower Lip Depress",
+          "evidence": 0.0334
+        },
+        {
+          "action_unit": "AU17 Chin Raiser",
+          "evidence": 0.2084
+        },
+        {
+          "action_unit": "AU18 Lip Pucker",
+          "evidence": 0.0311
+        },
+        {
+          "action_unit": "AU19 Tongue Show",
+          "evidence": 0.0177
+        },
+        {
+          "action_unit": "AU20 Lip Stretch",
+          "evidence": 0.0335
+        },
+        {
+          "action_unit": "AU22 Lip Funneler",
+          "evidence": 0.0246
+        },
+        {
+          "action_unit": "AU23 Lip Tightener",
+          "evidence": 0.1246
+        },
+        {
+          "action_unit": "AU24 Lip Presser",
+          "evidence": 0.1232
+        },
+        {
+          "action_unit": "AU25 Lips Part",
+          "evidence": 0.4028
+        },
+        {
+          "action_unit": "AU26 Jaw Drop",
+          "evidence": 0.319
+        },
+        {
+          "action_unit": "AU27 Mouth Stretch",
+          "evidence": 0.0432
+        },
+        {
+          "action_unit": "AU28 Lips Suck",
+          "evidence": 0.0163
+        },
+        {
+          "action_unit": "AU32 Bite",
+          "evidence": 0.0259
+        },
+        {
+          "action_unit": "AU34 Puff",
+          "evidence": 0.0129
+        },
+        {
+          "action_unit": "AU37 Lip Wipe",
+          "evidence": 0.0113
+        },
+        {
+          "action_unit": "AU38 Nostril Dilate",
+          "evidence": 0.0385
+        },
+        {
+          "action_unit": "AU43 Eye Closure",
+          "evidence": 0.1145
+        },
+        {
+          "action_unit": "AU53 Head Up",
+          "evidence": 0.0685
+        },
+        {
+          "action_unit": "AU54 Head Down",
+          "evidence": 0.1002
+        },
+        {
+          "action_unit": "Hand over Mouth",
+          "evidence": 0.0105
+        },
+        {
+          "action_unit": "Hand over Eyes",
+          "evidence": 0.0095
+        },
+        {
+          "action_unit": "Hand over Forehead",
+          "evidence": 0.0389
+        },
+        {
+          "action_unit": "Hand over Face",
+          "evidence": 0.0181
+        },
+        {
+          "action_unit": "Hand touching Face / Head",
+          "evidence": 0.1514
+        }
+      ],
+      "facs_count": 36,
+      "descriptions": [
+        {
+          "name": "Beaming",
+          "score": 0.0223
+        },
+        {
+          "name": "Biting lip",
+          "score": 0.0146
+        },
+        {
+          "name": "Cheering",
+          "score": 0.0062
+        },
+        {
+          "name": "Cringe",
+          "score": 0.0402
+        },
+        {
+          "name": "Cry",
+          "score": 0.0451
+        },
+        {
+          "name": "Eyes closed",
+          "score": 0.0785
+        },
+        {
+          "name": "Face in hands",
+          "score": 0.0776
+        },
+        {
+          "name": "Frown",
+          "score": 0.1178
+        },
+        {
+          "name": "Gasp",
+          "score": 0.0224
+        },
+        {
+          "name": "Glare",
+          "score": 0.0949
+        },
+        {
+          "name": "Glaring",
+          "score": 0.1081
+        },
+        {
+          "name": "Grimace",
+          "score": 0.0702
+        },
+        {
+          "name": "Grin",
+          "score": 0.0249
+        },
+        {
+          "name": "Jaw drop",
+          "score": 0.0233
+        },
+        {
+          "name": "Laugh",
+          "score": 0.0237
+        },
+        {
+          "name": "Licking lip",
+          "score": 0.0017
+        },
+        {
+          "name": "Pout",
+          "score": 0.0538
+        },
+        {
+          "name": "Scowl",
+          "score": 0.0709
+        },
+        {
+          "name": "Smile",
+          "score": 0.0848
+        },
+        {
+          "name": "Smirk",
+          "score": 0.0429
+        },
+        {
+          "name": "Snarl",
+          "score": 0.0178
+        },
+        {
+          "name": "Squint",
+          "score": 0.0531
+        },
+        {
+          "name": "Sulking",
+          "score": 0.0598
+        },
+        {
+          "name": "Tongue out",
+          "score": -0.0019
+        },
+        {
+          "name": "Wide-eyed",
+          "score": 0.0964
+        },
+        {
+          "name": "Wince",
+          "score": 0.0276
+        },
+        {
+          "name": "Wrinkled nose",
+          "score": 0.0188
+        }
+      ],
+      "frame_number": 0,
+      "frame_time": null,
+      "detection_confidence": 0.9999,
+      "capture_timestamp": 1763964686.1995044,
+      "analysis_timestamp": 1763964687.4705334
+    },
+    {
+      "face_id": "face_0",
+      "bounding_box": {
+        "x": 327.1656799316406,
+        "y": 4.133430480957031,
+        "width": 133.213623046875,
+        "height": 178.12805938720703
+      },
+      "emotions": {
+        "top_3": [
+          {
+            "name": "Concentration",
+            "score": 0.4705
+          },
+          {
+            "name": "Calmness",
+            "score": 0.4593
+          },
+          {
+            "name": "Boredom",
+            "score": 0.4325
+          }
+        ],
+        "all_emotions": [
+          {
+            "name": "Concentration",
+            "score": 0.4705
+          },
+          {
+            "name": "Calmness",
+            "score": 0.4593
+          },
+          {
+            "name": "Boredom",
+            "score": 0.4325
+          },
+          {
+            "name": "Confusion",
+            "score": 0.4194
+          },
+          {
+            "name": "Doubt",
+            "score": 0.3475
+          },
+          {
+            "name": "Disappointment",
+            "score": 0.3406
+          },
+          {
+            "name": "Tiredness",
+            "score": 0.2932
+          },
+          {
+            "name": "Interest",
+            "score": 0.2886
+          },
+          {
+            "name": "Sadness",
+            "score": 0.2523
+          },
+          {
+            "name": "Contemplation",
+            "score": 0.2336
+          },
+          {
+            "name": "Distress",
+            "score": 0.2247
+          },
+          {
+            "name": "Awkwardness",
+            "score": 0.2033
+          },
+          {
+            "name": "Anxiety",
+            "score": 0.1777
+          },
+          {
+            "name": "Contempt",
+            "score": 0.1767
+          },
+          {
+            "name": "Realization",
+            "score": 0.1728
+          },
+          {
+            "name": "Determination",
+            "score": 0.1349
+          },
+          {
+            "name": "Pain",
+            "score": 0.1318
+          },
+          {
+            "name": "Contentment",
+            "score": 0.1297
+          },
+          {
+            "name": "Entrancement",
+            "score": 0.1278
+          },
+          {
+            "name": "Amusement",
+            "score": 0.1266
+          },
+          {
+            "name": "Satisfaction",
+            "score": 0.1151
+          },
+          {
+            "name": "Embarrassment",
+            "score": 0.1091
+          },
+          {
+            "name": "Fear",
+            "score": 0.1079
+          },
+          {
+            "name": "Anger",
+            "score": 0.0976
+          },
+          {
+            "name": "Awe",
+            "score": 0.0971
+          },
+          {
+            "name": "Guilt",
+            "score": 0.0968
+          },
+          {
+            "name": "Empathic Pain",
+            "score": 0.0958
+          },
+          {
+            "name": "Admiration",
+            "score": 0.0949
+          },
+          {
+            "name": "Disgust",
+            "score": 0.0935
+          },
+          {
+            "name": "Joy",
+            "score": 0.0882
+          },
+          {
+            "name": "Love",
+            "score": 0.0873
+          },
+          {
+            "name": "Relief",
+            "score": 0.0855
+          },
+          {
+            "name": "Shame",
+            "score": 0.0836
+          },
+          {
+            "name": "Nostalgia",
+            "score": 0.0704
+          },
+          {
+            "name": "Adoration",
+            "score": 0.07
+          },
+          {
+            "name": "Sympathy",
+            "score": 0.0687
+          },
+          {
+            "name": "Pride",
+            "score": 0.0686
+          },
+          {
+            "name": "Surprise (negative)",
+            "score": 0.0679
+          },
+          {
+            "name": "Aesthetic Appreciation",
+            "score": 0.0667
+          },
+          {
+            "name": "Excitement",
+            "score": 0.0638
+          },
+          {
+            "name": "Surprise (positive)",
+            "score": 0.055
+          },
+          {
+            "name": "Desire",
+            "score": 0.0515
+          },
+          {
+            "name": "Craving",
+            "score": 0.0508
+          },
+          {
+            "name": "Horror",
+            "score": 0.0495
+          },
+          {
+            "name": "Envy",
+            "score": 0.0485
+          },
+          {
+            "name": "Romance",
+            "score": 0.0424
+          },
+          {
+            "name": "Ecstasy",
+            "score": 0.0332
+          },
+          {
+            "name": "Triumph",
+            "score": 0.0315
+          }
+        ],
+        "count": 48
+      },
+      "facs": [
+        {
+          "action_unit": "AU1 Inner Brow Raise",
+          "evidence": 0.3905
+        },
+        {
+          "action_unit": "AU2 Outer Brow Raise",
+          "evidence": 0.2513
+        },
+        {
+          "action_unit": "AU4 Brow Lowerer",
+          "evidence": 0.4898
+        },
+        {
+          "action_unit": "AU5 Upper Lid Raise",
+          "evidence": 0.267
+        },
+        {
+          "action_unit": "AU6 Cheek Raise",
+          "evidence": 0.1264
+        },
+        {
+          "action_unit": "AU7 Lids Tight",
+          "evidence": 0.2713
+        },
+        {
+          "action_unit": "AU9 Nose Wrinkle",
+          "evidence": 0.0435
+        },
+        {
+          "action_unit": "AU10 Upper Lip Raiser",
+          "evidence": 0.0828
+        },
+        {
+          "action_unit": "AU11 Nasolabial Furrow Deepener",
+          "evidence": 0.0348
+        },
+        {
+          "action_unit": "AU12 Lip Corner Puller",
+          "evidence": 0.1608
+        },
+        {
+          "action_unit": "AU14 Dimpler",
+          "evidence": 0.0502
+        },
+        {
+          "action_unit": "AU15 Lip Corner Depressor",
+          "evidence": 0.0864
+        },
+        {
+          "action_unit": "AU16 Lower Lip Depress",
+          "evidence": 0.036
+        },
+        {
+          "action_unit": "AU17 Chin Raiser",
+          "evidence": 0.2025
+        },
+        {
+          "action_unit": "AU18 Lip Pucker",
+          "evidence": 0.0312
+        },
+        {
+          "action_unit": "AU19 Tongue Show",
+          "evidence": 0.0175
+        },
+        {
+          "action_unit": "AU20 Lip Stretch",
+          "evidence": 0.0329
+        },
+        {
+          "action_unit": "AU22 Lip Funneler",
+          "evidence": 0.0258
+        },
+        {
+          "action_unit": "AU23 Lip Tightener",
+          "evidence": 0.1192
+        },
+        {
+          "action_unit": "AU24 Lip Presser",
+          "evidence": 0.1116
+        },
+        {
+          "action_unit": "AU25 Lips Part",
+          "evidence": 0.4328
+        },
+        {
+          "action_unit": "AU26 Jaw Drop",
+          "evidence": 0.3353
+        },
+        {
+          "action_unit": "AU27 Mouth Stretch",
+          "evidence": 0.0441
+        },
+        {
+          "action_unit": "AU28 Lips Suck",
+          "evidence": 0.0157
+        },
+        {
+          "action_unit": "AU32 Bite",
+          "evidence": 0.0258
+        },
+        {
+          "action_unit": "AU34 Puff",
+          "evidence": 0.0126
+        },
+        {
+          "action_unit": "AU37 Lip Wipe",
+          "evidence": 0.0107
+        },
+        {
+          "action_unit": "AU38 Nostril Dilate",
+          "evidence": 0.0374
+        },
+        {
+          "action_unit": "AU43 Eye Closure",
+          "evidence": 0.115
+        },
+        {
+          "action_unit": "AU53 Head Up",
+          "evidence": 0.0642
+        },
+        {
+          "action_unit": "AU54 Head Down",
+          "evidence": 0.1009
+        },
+        {
+          "action_unit": "Hand over Mouth",
+          "evidence": 0.011
+        },
+        {
+          "action_unit": "Hand over Eyes",
+          "evidence": 0.0099
+        },
+        {
+          "action_unit": "Hand over Forehead",
+          "evidence": 0.04
+        },
+        {
+          "action_unit": "Hand over Face",
+          "evidence": 0.0192
+        },
+        {
+          "action_unit": "Hand touching Face / Head",
+          "evidence": 0.1767
+        }
+      ],
+      "facs_count": 36,
+      "descriptions": [
+        {
+          "name": "Beaming",
+          "score": 0.0228
+        },
+        {
+          "name": "Biting lip",
+          "score": 0.012
+        },
+        {
+          "name": "Cheering",
+          "score": 0.008
+        },
+        {
+          "name": "Cringe",
+          "score": 0.0428
+        },
+        {
+          "name": "Cry",
+          "score": 0.0478
+        },
+        {
+          "name": "Eyes closed",
+          "score": 0.0823
+        },
+        {
+          "name": "Face in hands",
+          "score": 0.0714
+        },
+        {
+          "name": "Frown",
+          "score": 0.1195
+        },
+        {
+          "name": "Gasp",
+          "score": 0.0189
+        },
+        {
+          "name": "Glare",
+          "score": 0.0951
+        },
+        {
+          "name": "Glaring",
+          "score": 0.109
+        },
+        {
+          "name": "Grimace",
+          "score": 0.0746
+        },
+        {
+          "name": "Grin",
+          "score": 0.025
+        },
+        {
+          "name": "Jaw drop",
+          "score": 0.02
+        },
+        {
+          "name": "Laugh",
+          "score": 0.0232
+        },
+        {
+          "name": "Licking lip",
+          "score": 0.0008
+        },
+        {
+          "name": "Pout",
+          "score": 0.0542
+        },
+        {
+          "name": "Scowl",
+          "score": 0.0735
+        },
+        {
+          "name": "Smile",
+          "score": 0.0849
+        },
+        {
+          "name": "Smirk",
+          "score": 0.0422
+        },
+        {
+          "name": "Snarl",
+          "score": 0.0199
+        },
+        {
+          "name": "Squint",
+          "score": 0.0561
+        },
+        {
+          "name": "Sulking",
+          "score": 0.0592
+        },
+        {
+          "name": "Tongue out",
+          "score": -0.0019
+        },
+        {
+          "name": "Wide-eyed",
+          "score": 0.0901
+        },
+        {
+          "name": "Wince",
+          "score": 0.0306
+        },
+        {
+          "name": "Wrinkled nose",
+          "score": 0.0211
+        }
+      ],
+      "frame_number": 0,
+      "frame_time": null,
+      "detection_confidence": 0.9999,
+      "capture_timestamp": 1763964686.23721,
+      "analysis_timestamp": 1763964687.7032492
+    },
+    {
+      "face_id": "face_0",
+      "bounding_box": {
+        "x": 327.4376220703125,
+        "y": 4.681728363037109,
+        "width": 132.96209716796875,
+        "height": 176.52211380004883
+      },
+      "emotions": {
+        "top_3": [
+          {
+            "name": "Concentration",
+            "score": 0.4636
+          },
+          {
+            "name": "Calmness",
+            "score": 0.4605
+          },
+          {
+            "name": "Boredom",
+            "score": 0.4207
+          }
+        ],
+        "all_emotions": [
+          {
+            "name": "Concentration",
+            "score": 0.4636
+          },
+          {
+            "name": "Calmness",
+            "score": 0.4605
+          },
+          {
+            "name": "Boredom",
+            "score": 0.4207
+          },
+          {
+            "name": "Confusion",
+            "score": 0.4192
+          },
+          {
+            "name": "Doubt",
+            "score": 0.3452
+          },
+          {
+            "name": "Disappointment",
+            "score": 0.3244
+          },
+          {
+            "name": "Interest",
+            "score": 0.3032
+          },
+          {
+            "name": "Tiredness",
+            "score": 0.2782
+          },
+          {
+            "name": "Sadness",
+            "score": 0.2353
+          },
+          {
+            "name": "Contemplation",
+            "score": 0.2295
+          },
+          {
+            "name": "Distress",
+            "score": 0.2143
+          },
+          {
+            "name": "Awkwardness",
+            "score": 0.207
+          },
+          {
+            "name": "Contempt",
+            "score": 0.1758
+          },
+          {
+            "name": "Realization",
+            "score": 0.1748
+          },
+          {
+            "name": "Anxiety",
+            "score": 0.1704
+          },
+          {
+            "name": "Amusement",
+            "score": 0.1404
+          },
+          {
+            "name": "Contentment",
+            "score": 0.1366
+          },
+          {
+            "name": "Determination",
+            "score": 0.1332
+          },
+          {
+            "name": "Entrancement",
+            "score": 0.1306
+          },
+          {
+            "name": "Pain",
+            "score": 0.1253
+          },
+          {
+            "name": "Satisfaction",
+            "score": 0.1242
+          },
+          {
+            "name": "Fear",
+            "score": 0.1085
+          },
+          {
+            "name": "Embarrassment",
+            "score": 0.1074
+          },
+          {
+            "name": "Awe",
+            "score": 0.104
+          },
+          {
+            "name": "Admiration",
+            "score": 0.102
+          },
+          {
+            "name": "Joy",
+            "score": 0.0991
+          },
+          {
+            "name": "Love",
+            "score": 0.0954
+          },
+          {
+            "name": "Anger",
+            "score": 0.0935
+          },
+          {
+            "name": "Empathic Pain",
+            "score": 0.0927
+          },
+          {
+            "name": "Disgust",
+            "score": 0.0925
+          },
+          {
+            "name": "Guilt",
+            "score": 0.0917
+          },
+          {
+            "name": "Relief",
+            "score": 0.0882
+          },
+          {
+            "name": "Shame",
+            "score": 0.0794
+          },
+          {
+            "name": "Adoration",
+            "score": 0.076
+          },
+          {
+            "name": "Excitement",
+            "score": 0.0714
+          },
+          {
+            "name": "Pride",
+            "score": 0.0712
+          },
+          {
+            "name": "Nostalgia",
+            "score": 0.0708
+          },
+          {
+            "name": "Surprise (negative)",
+            "score": 0.0707
+          },
+          {
+            "name": "Aesthetic Appreciation",
+            "score": 0.0699
+          },
+          {
+            "name": "Sympathy",
+            "score": 0.0692
+          },
+          {
+            "name": "Surprise (positive)",
+            "score": 0.0602
+          },
+          {
+            "name": "Desire",
+            "score": 0.055
+          },
+          {
+            "name": "Craving",
+            "score": 0.0528
+          },
+          {
+            "name": "Horror",
+            "score": 0.0514
+          },
+          {
+            "name": "Envy",
+            "score": 0.049
+          },
+          {
+            "name": "Romance",
+            "score": 0.045
+          },
+          {
+            "name": "Ecstasy",
+            "score": 0.0359
+          },
+          {
+            "name": "Triumph",
+            "score": 0.0336
+          }
+        ],
+        "count": 48
+      },
+      "facs": [
+        {
+          "action_unit": "AU1 Inner Brow Raise",
+          "evidence": 0.4
+        },
+        {
+          "action_unit": "AU2 Outer Brow Raise",
+          "evidence": 0.2618
+        },
+        {
+          "action_unit": "AU4 Brow Lowerer",
+          "evidence": 0.466
+        },
+        {
+          "action_unit": "AU5 Upper Lid Raise",
+          "evidence": 0.2763
+        },
+        {
+          "action_unit": "AU6 Cheek Raise",
+          "evidence": 0.1253
+        },
+        {
+          "action_unit": "AU7 Lids Tight",
+          "evidence": 0.2667
+        },
+        {
+          "action_unit": "AU9 Nose Wrinkle",
+          "evidence": 0.0409
+        },
+        {
+          "action_unit": "AU10 Upper Lip Raiser",
+          "evidence": 0.0797
+        },
+        {
+          "action_unit": "AU11 Nasolabial Furrow Deepener",
+          "evidence": 0.034
+        },
+        {
+          "action_unit": "AU12 Lip Corner Puller",
+          "evidence": 0.1747
+        },
+        {
+          "action_unit": "AU14 Dimpler",
+          "evidence": 0.0545
+        },
+        {
+          "action_unit": "AU15 Lip Corner Depressor",
+          "evidence": 0.0861
+        },
+        {
+          "action_unit": "AU16 Lower Lip Depress",
+          "evidence": 0.0336
+        },
+        {
+          "action_unit": "AU17 Chin Raiser",
+          "evidence": 0.1996
+        },
+        {
+          "action_unit": "AU18 Lip Pucker",
+          "evidence": 0.0289
+        },
+        {
+          "action_unit": "AU19 Tongue Show",
+          "evidence": 0.0173
+        },
+        {
+          "action_unit": "AU20 Lip Stretch",
+          "evidence": 0.0334
+        },
+        {
+          "action_unit": "AU22 Lip Funneler",
+          "evidence": 0.0232
+        },
+        {
+          "action_unit": "AU23 Lip Tightener",
+          "evidence": 0.1185
+        },
+        {
+          "action_unit": "AU24 Lip Presser",
+          "evidence": 0.1195
+        },
+        {
+          "action_unit": "AU25 Lips Part",
+          "evidence": 0.4126
+        },
+        {
+          "action_unit": "AU26 Jaw Drop",
+          "evidence": 0.3201
+        },
+        {
+          "action_unit": "AU27 Mouth Stretch",
+          "evidence": 0.0438
+        },
+        {
+          "action_unit": "AU28 Lips Suck",
+          "evidence": 0.0157
+        },
+        {
+          "action_unit": "AU32 Bite",
+          "evidence": 0.0263
+        },
+        {
+          "action_unit": "AU34 Puff",
+          "evidence": 0.012
+        },
+        {
+          "action_unit": "AU37 Lip Wipe",
+          "evidence": 0.011
+        },
+        {
+          "action_unit": "AU38 Nostril Dilate",
+          "evidence": 0.0373
+        },
+        {
+          "action_unit": "AU43 Eye Closure",
+          "evidence": 0.1077
+        },
+        {
+          "action_unit": "AU53 Head Up",
+          "evidence": 0.0686
+        },
+        {
+          "action_unit": "AU54 Head Down",
+          "evidence": 0.0982
+        },
+        {
+          "action_unit": "Hand over Mouth",
+          "evidence": 0.0105
+        },
+        {
+          "action_unit": "Hand over Eyes",
+          "evidence": 0.009
+        },
+        {
+          "action_unit": "Hand over Forehead",
+          "evidence": 0.0367
+        },
+        {
+          "action_unit": "Hand over Face",
+          "evidence": 0.0172
+        },
+        {
+          "action_unit": "Hand touching Face / Head",
+          "evidence": 0.1476
+        }
+      ],
+      "facs_count": 36,
+      "descriptions": [
+        {
+          "name": "Beaming",
+          "score": 0.0238
+        },
+        {
+          "name": "Biting lip",
+          "score": 0.0169
+        },
+        {
+          "name": "Cheering",
+          "score": 0.0069
+        },
+        {
+          "name": "Cringe",
+          "score": 0.0403
+        },
+        {
+          "name": "Cry",
+          "score": 0.0451
+        },
+        {
+          "name": "Eyes closed",
+          "score": 0.0696
+        },
+        {
+          "name": "Face in hands",
+          "score": 0.0796
+        },
+        {
+          "name": "Frown",
+          "score": 0.1156
+        },
+        {
+          "name": "Gasp",
+          "score": 0.0231
+        },
+        {
+          "name": "Glare",
+          "score": 0.0939
+        },
+        {
+          "name": "Glaring",
+          "score": 0.1074
+        },
+        {
+          "name": "Grimace",
+          "score": 0.0705
+        },
+        {
+          "name": "Grin",
+          "score": 0.0263
+        },
+        {
+          "name": "Jaw drop",
+          "score": 0.0226
+        },
+        {
+          "name": "Laugh",
+          "score": 0.0245
+        },
+        {
+          "name": "Licking lip",
+          "score": 0.0024
+        },
+        {
+          "name": "Pout",
+          "score": 0.0525
+        },
+        {
+          "name": "Scowl",
+          "score": 0.0698
+        },
+        {
+          "name": "Smile",
+          "score": 0.0874
+        },
+        {
+          "name": "Smirk",
+          "score": 0.0447
+        },
+        {
+          "name": "Snarl",
+          "score": 0.0181
+        },
+        {
+          "name": "Squint",
+          "score": 0.0496
+        },
+        {
+          "name": "Sulking",
+          "score": 0.0587
+        },
+        {
+          "name": "Tongue out",
+          "score": -0.0012
+        },
+        {
+          "name": "Wide-eyed",
+          "score": 0.1003
+        },
+        {
+          "name": "Wince",
+          "score": 0.0278
+        },
+        {
+          "name": "Wrinkled nose",
+          "score": 0.0186
+        }
+      ],
+      "frame_number": 0,
+      "frame_time": null,
+      "detection_confidence": 0.9999,
+      "capture_timestamp": 1763964686.2771285,
+      "analysis_timestamp": 1763964687.9267948
+    },
+    {
+      "face_id": "face_0",
+      "bounding_box": {
+        "x": 326.70928955078125,
+        "y": 4.027580261230469,
+        "width": 134.08969116210938,
+        "height": 178.32324981689453
+      },
+      "emotions": {
+        "top_3": [
+          {
+            "name": "Concentration",
+            "score": 0.4923
+          },
+          {
+            "name": "Calmness",
+            "score": 0.4763
+          },
+          {
+            "name": "Boredom",
+            "score": 0.4475
+          }
+        ],
+        "all_emotions": [
+          {
+            "name": "Concentration",
+            "score": 0.4923
+          },
+          {
+            "name": "Calmness",
+            "score": 0.4763
+          },
+          {
+            "name": "Boredom",
+            "score": 0.4475
+          },
+          {
+            "name": "Confusion",
+            "score": 0.4194
+          },
+          {
+            "name": "Doubt",
+            "score": 0.3527
+          },
+          {
+            "name": "Disappointment",
+            "score": 0.3371
+          },
+          {
+            "name": "Interest",
+            "score": 0.2933
+          },
+          {
+            "name": "Tiredness",
+            "score": 0.2889
+          },
+          {
+            "name": "Sadness",
+            "score": 0.2596
+          },
+          {
+            "name": "Contemplation",
+            "score": 0.2399
+          },
+          {
+            "name": "Distress",
+            "score": 0.2167
+          },
+          {
+            "name": "Awkwardness",
+            "score": 0.2015
+          },
+          {
+            "name": "Contempt",
+            "score": 0.1846
+          },
+          {
+            "name": "Anxiety",
+            "score": 0.1728
+          },
+          {
+            "name": "Realization",
+            "score": 0.1685
+          },
+          {
+            "name": "Determination",
+            "score": 0.139
+          },
+          {
+            "name": "Entrancement",
+            "score": 0.1316
+          },
+          {
+            "name": "Pain",
+            "score": 0.1298
+          },
+          {
+            "name": "Contentment",
+            "score": 0.1278
+          },
+          {
+            "name": "Amusement",
+            "score": 0.1186
+          },
+          {
+            "name": "Satisfaction",
+            "score": 0.1099
+          },
+          {
+            "name": "Fear",
+            "score": 0.1073
+          },
+          {
+            "name": "Embarrassment",
+            "score": 0.1049
+          },
+          {
+            "name": "Anger",
+            "score": 0.0996
+          },
+          {
+            "name": "Disgust",
+            "score": 0.0978
+          },
+          {
+            "name": "Empathic Pain",
+            "score": 0.0965
+          },
+          {
+            "name": "Awe",
+            "score": 0.0962
+          },
+          {
+            "name": "Guilt",
+            "score": 0.0956
+          },
+          {
+            "name": "Admiration",
+            "score": 0.0942
+          },
+          {
+            "name": "Love",
+            "score": 0.084
+          },
+          {
+            "name": "Shame",
+            "score": 0.0824
+          },
+          {
+            "name": "Joy",
+            "score": 0.0813
+          },
+          {
+            "name": "Relief",
+            "score": 0.0779
+          },
+          {
+            "name": "Nostalgia",
+            "score": 0.0713
+          },
+          {
+            "name": "Sympathy",
+            "score": 0.0699
+          },
+          {
+            "name": "Adoration",
+            "score": 0.0688
+          },
+          {
+            "name": "Aesthetic Appreciation",
+            "score": 0.0674
+          },
+          {
+            "name": "Pride",
+            "score": 0.0672
+          },
+          {
+            "name": "Surprise (negative)",
+            "score": 0.0663
+          },
+          {
+            "name": "Excitement",
+            "score": 0.0594
+          },
+          {
+            "name": "Surprise (positive)",
+            "score": 0.0528
+          },
+          {
+            "name": "Craving",
+            "score": 0.0521
+          },
+          {
+            "name": "Desire",
+            "score": 0.0515
+          },
+          {
+            "name": "Envy",
+            "score": 0.0509
+          },
+          {
+            "name": "Horror",
+            "score": 0.0485
+          },
+          {
+            "name": "Romance",
+            "score": 0.0416
+          },
+          {
+            "name": "Ecstasy",
+            "score": 0.031
+          },
+          {
+            "name": "Triumph",
+            "score": 0.0299
+          }
+        ],
+        "count": 48
+      },
+      "facs": [
+        {
+          "action_unit": "AU1 Inner Brow Raise",
+          "evidence": 0.368
+        },
+        {
+          "action_unit": "AU2 Outer Brow Raise",
+          "evidence": 0.2352
+        },
+        {
+          "action_unit": "AU4 Brow Lowerer",
+          "evidence": 0.477
+        },
+        {
+          "action_unit": "AU5 Upper Lid Raise",
+          "evidence": 0.2526
+        },
+        {
+          "action_unit": "AU6 Cheek Raise",
+          "evidence": 0.1276
+        },
+        {
+          "action_unit": "AU7 Lids Tight",
+          "evidence": 0.2761
+        },
+        {
+          "action_unit": "AU9 Nose Wrinkle",
+          "evidence": 0.0449
+        },
+        {
+          "action_unit": "AU10 Upper Lip Raiser",
+          "evidence": 0.0818
+        },
+        {
+          "action_unit": "AU11 Nasolabial Furrow Deepener",
+          "evidence": 0.0344
+        },
+        {
+          "action_unit": "AU12 Lip Corner Puller",
+          "evidence": 0.1667
+        },
+        {
+          "action_unit": "AU14 Dimpler",
+          "evidence": 0.0483
+        },
+        {
+          "action_unit": "AU15 Lip Corner Depressor",
+          "evidence": 0.085
+        },
+        {
+          "action_unit": "AU16 Lower Lip Depress",
+          "evidence": 0.0359
+        },
+        {
+          "action_unit": "AU17 Chin Raiser",
+          "evidence": 0.2026
+        },
+        {
+          "action_unit": "AU18 Lip Pucker",
+          "evidence": 0.0295
+        },
+        {
+          "action_unit": "AU19 Tongue Show",
+          "evidence": 0.0189
+        },
+        {
+          "action_unit": "AU20 Lip Stretch",
+          "evidence": 0.0322
+        },
+        {
+          "action_unit": "AU22 Lip Funneler",
+          "evidence": 0.0242
+        },
+        {
+          "action_unit": "AU23 Lip Tightener",
+          "evidence": 0.1268
+        },
+        {
+          "action_unit": "AU24 Lip Presser",
+          "evidence": 0.1127
+        },
+        {
+          "action_unit": "AU25 Lips Part",
+          "evidence": 0.4376
+        },
+        {
+          "action_unit": "AU26 Jaw Drop",
+          "evidence": 0.3356
+        },
+        {
+          "action_unit": "AU27 Mouth Stretch",
+          "evidence": 0.0428
+        },
+        {
+          "action_unit": "AU28 Lips Suck",
+          "evidence": 0.0159
+        },
+        {
+          "action_unit": "AU32 Bite",
+          "evidence": 0.0266
+        },
+        {
+          "action_unit": "AU34 Puff",
+          "evidence": 0.0125
+        },
+        {
+          "action_unit": "AU37 Lip Wipe",
+          "evidence": 0.0113
+        },
+        {
+          "action_unit": "AU38 Nostril Dilate",
+          "evidence": 0.0371
+        },
+        {
+          "action_unit": "AU43 Eye Closure",
+          "evidence": 0.1159
+        },
+        {
+          "action_unit": "AU53 Head Up",
+          "evidence": 0.0654
+        },
+        {
+          "action_unit": "AU54 Head Down",
+          "evidence": 0.0942
+        },
+        {
+          "action_unit": "Hand over Mouth",
+          "evidence": 0.0106
+        },
+        {
+          "action_unit": "Hand over Eyes",
+          "evidence": 0.0089
+        },
+        {
+          "action_unit": "Hand over Forehead",
+          "evidence": 0.0318
+        },
+        {
+          "action_unit": "Hand over Face",
+          "evidence": 0.017
+        },
+        {
+          "action_unit": "Hand touching Face / Head",
+          "evidence": 0.1511
+        }
+      ],
+      "facs_count": 36,
+      "descriptions": [
+        {
+          "name": "Beaming",
+          "score": 0.022
+        },
+        {
+          "name": "Biting lip",
+          "score": 0.0115
+        },
+        {
+          "name": "Cheering",
+          "score": 0.008
+        },
+        {
+          "name": "Cringe",
+          "score": 0.0402
+        },
+        {
+          "name": "Cry",
+          "score": 0.0451
+        },
+        {
+          "name": "Eyes closed",
+          "score": 0.0743
+        },
+        {
+          "name": "Face in hands",
+          "score": 0.0695
+        },
+        {
+          "name": "Frown",
+          "score": 0.1197
+        },
+        {
+          "name": "Gasp",
+          "score": 0.0216
+        },
+        {
+          "name": "Glare",
+          "score": 0.0976
+        },
+        {
+          "name": "Glaring",
+          "score": 0.1124
+        },
+        {
+          "name": "Grimace",
+          "score": 0.0711
+        },
+        {
+          "name": "Grin",
+          "score": 0.0238
+        },
+        {
+          "name": "Jaw drop",
+          "score": 0.0236
+        },
+        {
+          "name": "Laugh",
+          "score": 0.0217
+        },
+        {
+          "name": "Licking lip",
+          "score": 0.0002
+        },
+        {
+          "name": "Pout",
+          "score": 0.0537
+        },
+        {
+          "name": "Scowl",
+          "score": 0.0756
+        },
+        {
+          "name": "Smile",
+          "score": 0.0811
+        },
+        {
+          "name": "Smirk",
+          "score": 0.0404
+        },
+        {
+          "name": "Snarl",
+          "score": 0.0203
+        },
+        {
+          "name": "Squint",
+          "score": 0.0558
+        },
+        {
+          "name": "Sulking",
+          "score": 0.0584
+        },
+        {
+          "name": "Tongue out",
+          "score": -0.0019
+        },
+        {
+          "name": "Wide-eyed",
+          "score": 0.0922
+        },
+        {
+          "name": "Wince",
+          "score": 0.0279
+        },
+        {
+          "name": "Wrinkled nose",
+          "score": 0.0199
+        }
+      ],
+      "frame_number": 0,
+      "frame_time": null,
+      "detection_confidence": 0.9999,
+      "capture_timestamp": 1763964686.3020816,
+      "analysis_timestamp": 1763964688.1512554
+    },
+    {
+      "face_id": "face_0",
+      "bounding_box": {
+        "x": 325.5136413574219,
+        "y": 3.4198055267333984,
+        "width": 134.95159912109375,
+        "height": 179.32886695861816
+      },
+      "emotions": {
+        "top_3": [
+          {
+            "name": "Concentration",
+            "score": 0.4905
+          },
+          {
+            "name": "Calmness",
+            "score": 0.4627
+          },
+          {
+            "name": "Boredom",
+            "score": 0.4414
+          }
+        ],
+        "all_emotions": [
+          {
+            "name": "Concentration",
+            "score": 0.4905
+          },
+          {
+            "name": "Calmness",
+            "score": 0.4627
+          },
+          {
+            "name": "Boredom",
+            "score": 0.4414
+          },
+          {
+            "name": "Confusion",
+            "score": 0.4362
+          },
+          {
+            "name": "Doubt",
+            "score": 0.3628
+          },
+          {
+            "name": "Disappointment",
+            "score": 0.3411
+          },
+          {
+            "name": "Tiredness",
+            "score": 0.2895
+          },
+          {
+            "name": "Interest",
+            "score": 0.2876
+          },
+          {
+            "name": "Sadness",
+            "score": 0.2665
+          },
+          {
+            "name": "Contemplation",
+            "score": 0.241
+          },
+          {
+            "name": "Distress",
+            "score": 0.2241
+          },
+          {
+            "name": "Awkwardness",
+            "score": 0.2007
+          },
+          {
+            "name": "Contempt",
+            "score": 0.183
+          },
+          {
+            "name": "Anxiety",
+            "score": 0.1781
+          },
+          {
+            "name": "Realization",
+            "score": 0.1703
+          },
+          {
+            "name": "Determination",
+            "score": 0.1378
+          },
+          {
+            "name": "Pain",
+            "score": 0.1331
+          },
+          {
+            "name": "Entrancement",
+            "score": 0.1303
+          },
+          {
+            "name": "Contentment",
+            "score": 0.1214
+          },
+          {
+            "name": "Amusement",
+            "score": 0.1132
+          },
+          {
+            "name": "Fear",
+            "score": 0.1103
+          },
+          {
+            "name": "Embarrassment",
+            "score": 0.106
+          },
+          {
+            "name": "Satisfaction",
+            "score": 0.1034
+          },
+          {
+            "name": "Anger",
+            "score": 0.0999
+          },
+          {
+            "name": "Empathic Pain",
+            "score": 0.0988
+          },
+          {
+            "name": "Disgust",
+            "score": 0.0979
+          },
+          {
+            "name": "Guilt",
+            "score": 0.0975
+          },
+          {
+            "name": "Awe",
+            "score": 0.0959
+          },
+          {
+            "name": "Admiration",
+            "score": 0.091
+          },
+          {
+            "name": "Shame",
+            "score": 0.0831
+          },
+          {
+            "name": "Love",
+            "score": 0.0791
+          },
+          {
+            "name": "Relief",
+            "score": 0.0763
+          },
+          {
+            "name": "Joy",
+            "score": 0.0759
+          },
+          {
+            "name": "Nostalgia",
+            "score": 0.0702
+          },
+          {
+            "name": "Sympathy",
+            "score": 0.0699
+          },
+          {
+            "name": "Surprise (negative)",
+            "score": 0.0682
+          },
+          {
+            "name": "Adoration",
+            "score": 0.0656
+          },
+          {
+            "name": "Aesthetic Appreciation",
+            "score": 0.0656
+          },
+          {
+            "name": "Pride",
+            "score": 0.0645
+          },
+          {
+            "name": "Excitement",
+            "score": 0.0567
+          },
+          {
+            "name": "Surprise (positive)",
+            "score": 0.0531
+          },
+          {
+            "name": "Craving",
+            "score": 0.0511
+          },
+          {
+            "name": "Envy",
+            "score": 0.0503
+          },
+          {
+            "name": "Desire",
+            "score": 0.0498
+          },
+          {
+            "name": "Horror",
+            "score": 0.0496
+          },
+          {
+            "name": "Romance",
+            "score": 0.0399
+          },
+          {
+            "name": "Ecstasy",
+            "score": 0.0297
+          },
+          {
+            "name": "Triumph",
+            "score": 0.0286
+          }
+        ],
+        "count": 48
+      },
+      "facs": [
+        {
+          "action_unit": "AU1 Inner Brow Raise",
+          "evidence": 0.3728
+        },
+        {
+          "action_unit": "AU2 Outer Brow Raise",
+          "evidence": 0.2433
+        },
+        {
+          "action_unit": "AU4 Brow Lowerer",
+          "evidence": 0.488
+        },
+        {
+          "action_unit": "AU5 Upper Lid Raise",
+          "evidence": 0.2672
+        },
+        {
+          "action_unit": "AU6 Cheek Raise",
+          "evidence": 0.1251
+        },
+        {
+          "action_unit": "AU7 Lids Tight",
+          "evidence": 0.2777
+        },
+        {
+          "action_unit": "AU9 Nose Wrinkle",
+          "evidence": 0.0466
+        },
+        {
+          "action_unit": "AU10 Upper Lip Raiser",
+          "evidence": 0.0914
+        },
+        {
+          "action_unit": "AU11 Nasolabial Furrow Deepener",
+          "evidence": 0.0362
+        },
+        {
+          "action_unit": "AU12 Lip Corner Puller",
+          "evidence": 0.1654
+        },
+        {
+          "action_unit": "AU14 Dimpler",
+          "evidence": 0.0477
+        },
+        {
+          "action_unit": "AU15 Lip Corner Depressor",
+          "evidence": 0.0806
+        },
+        {
+          "action_unit": "AU16 Lower Lip Depress",
+          "evidence": 0.0376
+        },
+        {
+          "action_unit": "AU17 Chin Raiser",
+          "evidence": 0.1857
+        },
+        {
+          "action_unit": "AU18 Lip Pucker",
+          "evidence": 0.0291
+        },
+        {
+          "action_unit": "AU19 Tongue Show",
+          "evidence": 0.0182
+        },
+        {
+          "action_unit": "AU20 Lip Stretch",
+          "evidence": 0.0324
+        },
+        {
+          "action_unit": "AU22 Lip Funneler",
+          "evidence": 0.025
+        },
+        {
+          "action_unit": "AU23 Lip Tightener",
+          "evidence": 0.1103
+        },
+        {
+          "action_unit": "AU24 Lip Presser",
+          "evidence": 0.1006
+        },
+        {
+          "action_unit": "AU25 Lips Part",
+          "evidence": 0.4852
+        },
+        {
+          "action_unit": "AU26 Jaw Drop",
+          "evidence": 0.3684
+        },
+        {
+          "action_unit": "AU27 Mouth Stretch",
+          "evidence": 0.0441
+        },
+        {
+          "action_unit": "AU28 Lips Suck",
+          "evidence": 0.0147
+        },
+        {
+          "action_unit": "AU32 Bite",
+          "evidence": 0.0286
+        },
+        {
+          "action_unit": "AU34 Puff",
+          "evidence": 0.012
+        },
+        {
+          "action_unit": "AU37 Lip Wipe",
+          "evidence": 0.0111
+        },
+        {
+          "action_unit": "AU38 Nostril Dilate",
+          "evidence": 0.038
+        },
+        {
+          "action_unit": "AU43 Eye Closure",
+          "evidence": 0.1093
+        },
+        {
+          "action_unit": "AU53 Head Up",
+          "evidence": 0.0708
+        },
+        {
+          "action_unit": "AU54 Head Down",
+          "evidence": 0.0954
+        },
+        {
+          "action_unit": "Hand over Mouth",
+          "evidence": 0.0104
+        },
+        {
+          "action_unit": "Hand over Eyes",
+          "evidence": 0.0097
+        },
+        {
+          "action_unit": "Hand over Forehead",
+          "evidence": 0.0395
+        },
+        {
+          "action_unit": "Hand over Face",
+          "evidence": 0.0168
+        },
+        {
+          "action_unit": "Hand touching Face / Head",
+          "evidence": 0.1505
+        }
+      ],
+      "facs_count": 36,
+      "descriptions": [
+        {
+          "name": "Beaming",
+          "score": 0.023
+        },
+        {
+          "name": "Biting lip",
+          "score": 0.0112
+        },
+        {
+          "name": "Cheering",
+          "score": 0.0077
+        },
+        {
+          "name": "Cringe",
+          "score": 0.0401
+        },
+        {
+          "name": "Cry",
+          "score": 0.043
+        },
+        {
+          "name": "Eyes closed",
+          "score": 0.0625
+        },
+        {
+          "name": "Face in hands",
+          "score": 0.0862
+        },
+        {
+          "name": "Frown",
+          "score": 0.1221
+        },
+        {
+          "name": "Gasp",
+          "score": 0.0228
+        },
+        {
+          "name": "Glare",
+          "score": 0.096
+        },
+        {
+          "name": "Glaring",
+          "score": 0.111
+        },
+        {
+          "name": "Grimace",
+          "score": 0.0686
+        },
+        {
+          "name": "Grin",
+          "score": 0.0232
+        },
+        {
+          "name": "Jaw drop",
+          "score": 0.0248
+        },
+        {
+          "name": "Laugh",
+          "score": 0.0224
+        },
+        {
+          "name": "Licking lip",
+          "score": -0.001
+        },
+        {
+          "name": "Pout",
+          "score": 0.0551
+        },
+        {
+          "name": "Scowl",
+          "score": 0.0753
+        },
+        {
+          "name": "Smile",
+          "score": 0.079
+        },
+        {
+          "name": "Smirk",
+          "score": 0.04
+        },
+        {
+          "name": "Snarl",
+          "score": 0.0189
+        },
+        {
+          "name": "Squint",
+          "score": 0.0546
+        },
+        {
+          "name": "Sulking",
+          "score": 0.0617
+        },
+        {
+          "name": "Tongue out",
+          "score": -0.0026
+        },
+        {
+          "name": "Wide-eyed",
+          "score": 0.0958
+        },
+        {
+          "name": "Wince",
+          "score": 0.0258
+        },
+        {
+          "name": "Wrinkled nose",
+          "score": 0.0189
+        }
+      ],
+      "frame_number": 0,
+      "frame_time": null,
+      "detection_confidence": 0.9999,
+      "capture_timestamp": 1763964686.335456,
+      "analysis_timestamp": 1763964688.396395
+    },
+    {
+      "face_id": "face_0",
+      "bounding_box": {
+        "x": 327.53369140625,
+        "y": 4.88066291809082,
+        "width": 132.77716064453125,
+        "height": 176.4506664276123
+      },
+      "emotions": {
+        "top_3": [
+          {
+            "name": "Concentration",
+            "score": 0.4524
+          },
+          {
+            "name": "Calmness",
+            "score": 0.4394
+          },
+          {
+            "name": "Confusion",
+            "score": 0.4268
+          }
+        ],
+        "all_emotions": [
+          {
+            "name": "Concentration",
+            "score": 0.4524
+          },
+          {
+            "name": "Calmness",
+            "score": 0.4394
+          },
+          {
+            "name": "Confusion",
+            "score": 0.4268
+          },
+          {
+            "name": "Boredom",
+            "score": 0.416
+          },
+          {
+            "name": "Disappointment",
+            "score": 0.3587
+          },
+          {
+            "name": "Doubt",
+            "score": 0.3475
+          },
+          {
+            "name": "Tiredness",
+            "score": 0.3146
+          },
+          {
+            "name": "Interest",
+            "score": 0.2704
+          },
+          {
+            "name": "Sadness",
+            "score": 0.2557
+          },
+          {
+            "name": "Distress",
+            "score": 0.2471
+          },
+          {
+            "name": "Contemplation",
+            "score": 0.232
+          },
+          {
+            "name": "Awkwardness",
+            "score": 0.2027
+          },
+          {
+            "name": "Anxiety",
+            "score": 0.1912
+          },
+          {
+            "name": "Realization",
+            "score": 0.1808
+          },
+          {
+            "name": "Contempt",
+            "score": 0.1687
+          },
+          {
+            "name": "Pain",
+            "score": 0.1402
+          },
+          {
+            "name": "Determination",
+            "score": 0.1296
+          },
+          {
+            "name": "Contentment",
+            "score": 0.1256
+          },
+          {
+            "name": "Entrancement",
+            "score": 0.1237
+          },
+          {
+            "name": "Amusement",
+            "score": 0.1227
+          },
+          {
+            "name": "Embarrassment",
+            "score": 0.1177
+          },
+          {
+            "name": "Satisfaction",
+            "score": 0.1147
+          },
+          {
+            "name": "Fear",
+            "score": 0.1091
+          },
+          {
+            "name": "Guilt",
+            "score": 0.1036
+          },
+          {
+            "name": "Empathic Pain",
+            "score": 0.0983
+          },
+          {
+            "name": "Relief",
+            "score": 0.0957
+          },
+          {
+            "name": "Awe",
+            "score": 0.0947
+          },
+          {
+            "name": "Anger",
+            "score": 0.0942
+          },
+          {
+            "name": "Admiration",
+            "score": 0.0917
+          },
+          {
+            "name": "Disgust",
+            "score": 0.0899
+          },
+          {
+            "name": "Shame",
+            "score": 0.0896
+          },
+          {
+            "name": "Love",
+            "score": 0.0862
+          },
+          {
+            "name": "Joy",
+            "score": 0.0848
+          },
+          {
+            "name": "Nostalgia",
+            "score": 0.0699
+          },
+          {
+            "name": "Adoration",
+            "score": 0.0684
+          },
+          {
+            "name": "Surprise (negative)",
+            "score": 0.0672
+          },
+          {
+            "name": "Sympathy",
+            "score": 0.0671
+          },
+          {
+            "name": "Pride",
+            "score": 0.0671
+          },
+          {
+            "name": "Aesthetic Appreciation",
+            "score": 0.0641
+          },
+          {
+            "name": "Excitement",
+            "score": 0.0617
+          },
+          {
+            "name": "Surprise (positive)",
+            "score": 0.0531
+          },
+          {
+            "name": "Desire",
+            "score": 0.0514
+          },
+          {
+            "name": "Craving",
+            "score": 0.0492
+          },
+          {
+            "name": "Horror",
+            "score": 0.0491
+          },
+          {
+            "name": "Envy",
+            "score": 0.0453
+          },
+          {
+            "name": "Romance",
+            "score": 0.0429
+          },
+          {
+            "name": "Ecstasy",
+            "score": 0.0335
+          },
+          {
+            "name": "Triumph",
+            "score": 0.0312
+          }
+        ],
+        "count": 48
+      },
+      "facs": [
+        {
+          "action_unit": "AU1 Inner Brow Raise",
+          "evidence": 0.4063
+        },
+        {
+          "action_unit": "AU2 Outer Brow Raise",
+          "evidence": 0.2682
+        },
+        {
+          "action_unit": "AU4 Brow Lowerer",
+          "evidence": 0.4623
+        },
+        {
+          "action_unit": "AU5 Upper Lid Raise",
+          "evidence": 0.261
+        },
+        {
+          "action_unit": "AU6 Cheek Raise",
+          "evidence": 0.139
+        },
+        {
+          "action_unit": "AU7 Lids Tight",
+          "evidence": 0.2734
+        },
+        {
+          "action_unit": "AU9 Nose Wrinkle",
+          "evidence": 0.0486
+        },
+        {
+          "action_unit": "AU10 Upper Lip Raiser",
+          "evidence": 0.0861
+        },
+        {
+          "action_unit": "AU11 Nasolabial Furrow Deepener",
+          "evidence": 0.0344
+        },
+        {
+          "action_unit": "AU12 Lip Corner Puller",
+          "evidence": 0.1878
+        },
+        {
+          "action_unit": "AU14 Dimpler",
+          "evidence": 0.0596
+        },
+        {
+          "action_unit": "AU15 Lip Corner Depressor",
+          "evidence": 0.0911
+        },
+        {
+          "action_unit": "AU16 Lower Lip Depress",
+          "evidence": 0.0356
+        },
+        {
+          "action_unit": "AU17 Chin Raiser",
+          "evidence": 0.2078
+        },
+        {
+          "action_unit": "AU18 Lip Pucker",
+          "evidence": 0.0319
+        },
+        {
+          "action_unit": "AU19 Tongue Show",
+          "evidence": 0.0183
+        },
+        {
+          "action_unit": "AU20 Lip Stretch",
+          "evidence": 0.0367
+        },
+        {
+          "action_unit": "AU22 Lip Funneler",
+          "evidence": 0.0284
+        },
+        {
+          "action_unit": "AU23 Lip Tightener",
+          "evidence": 0.1059
+        },
+        {
+          "action_unit": "AU24 Lip Presser",
+          "evidence": 0.1141
+        },
+        {
+          "action_unit": "AU25 Lips Part",
+          "evidence": 0.4392
+        },
+        {
+          "action_unit": "AU26 Jaw Drop",
+          "evidence": 0.3455
+        },
+        {
+          "action_unit": "AU27 Mouth Stretch",
+          "evidence": 0.0478
+        },
+        {
+          "action_unit": "AU28 Lips Suck",
+          "evidence": 0.0163
+        },
+        {
+          "action_unit": "AU32 Bite",
+          "evidence": 0.0287
+        },
+        {
+          "action_unit": "AU34 Puff",
+          "evidence": 0.013
+        },
+        {
+          "action_unit": "AU37 Lip Wipe",
+          "evidence": 0.0116
+        },
+        {
+          "action_unit": "AU38 Nostril Dilate",
+          "evidence": 0.0377
+        },
+        {
+          "action_unit": "AU43 Eye Closure",
+          "evidence": 0.135
+        },
+        {
+          "action_unit": "AU53 Head Up",
+          "evidence": 0.0711
+        },
+        {
+          "action_unit": "AU54 Head Down",
+          "evidence": 0.1156
+        },
+        {
+          "action_unit": "Hand over Mouth",
+          "evidence": 0.0105
+        },
+        {
+          "action_unit": "Hand over Eyes",
+          "evidence": 0.0121
+        },
+        {
+          "action_unit": "Hand over Forehead",
+          "evidence": 0.0557
+        },
+        {
+          "action_unit": "Hand over Face",
+          "evidence": 0.0215
+        },
+        {
+          "action_unit": "Hand touching Face / Head",
+          "evidence": 0.168
+        }
+      ],
+      "facs_count": 36,
+      "descriptions": [
+        {
+          "name": "Beaming",
+          "score": 0.0236
+        },
+        {
+          "name": "Biting lip",
+          "score": 0.0172
+        },
+        {
+          "name": "Cheering",
+          "score": 0.0067
+        },
+        {
+          "name": "Cringe",
+          "score": 0.0426
+        },
+        {
+          "name": "Cry",
+          "score": 0.0493
+        },
+        {
+          "name": "Eyes closed",
+          "score": 0.0823
+        },
+        {
+          "name": "Face in hands",
+          "score": 0.0849
+        },
+        {
+          "name": "Frown",
+          "score": 0.1191
+        },
+        {
+          "name": "Gasp",
+          "score": 0.0209
+        },
+        {
+          "name": "Glare",
+          "score": 0.09
+        },
+        {
+          "name": "Glaring",
+          "score": 0.1028
+        },
+        {
+          "name": "Grimace",
+          "score": 0.0738
+        },
+        {
+          "name": "Grin",
+          "score": 0.0263
+        },
+        {
+          "name": "Jaw drop",
+          "score": 0.0197
+        },
+        {
+          "name": "Laugh",
+          "score": 0.025
+        },
+        {
+          "name": "Licking lip",
+          "score": 0.0018
+        },
+        {
+          "name": "Pout",
+          "score": 0.0541
+        },
+        {
+          "name": "Scowl",
+          "score": 0.069
+        },
+        {
+          "name": "Smile",
+          "score": 0.0879
+        },
+        {
+          "name": "Smirk",
+          "score": 0.0438
+        },
+        {
+          "name": "Snarl",
+          "score": 0.017
+        },
+        {
+          "name": "Squint",
+          "score": 0.0539
+        },
+        {
+          "name": "Sulking",
+          "score": 0.0617
+        },
+        {
+          "name": "Tongue out",
+          "score": -0.0017
+        },
+        {
+          "name": "Wide-eyed",
+          "score": 0.0895
+        },
+        {
+          "name": "Wince",
+          "score": 0.03
+        },
+        {
+          "name": "Wrinkled nose",
+          "score": 0.0199
+        }
+      ],
+      "frame_number": 0,
+      "frame_time": null,
+      "detection_confidence": 0.9999,
+      "capture_timestamp": 1763964686.3594317,
+      "analysis_timestamp": 1763964688.6227753
+    }
+  ]
+}
+
